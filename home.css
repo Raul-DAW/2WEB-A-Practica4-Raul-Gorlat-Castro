@@ -1,0 +1,657 @@
+/*Import the Typographys*/
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+/*root*/
+
+/* Root - Typography */
+:root {
+  --font-barlow-condensed: "Barlow Condensed", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-playfair-display: "Playfair Display", serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/*************
+Section FrontPage
+****************/
+
+.FrontPage {
+  background-image: url("Imagenes/portada-negra.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding: 3rem 3rem;
+
+  .Navbar-FrontPage {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    max-width: 50rem;
+    width: 100%;
+    border: 1px solid white;
+    border-radius: 20px;
+    position: fixed;
+
+    .Logo {
+      width: auto;
+      height: 5rem;
+      object-fit: contain;
+      margin-right: 7rem;
+      padding-left: 2rem;
+    }
+
+    li {
+      list-style: none;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+      font-family: "Montserrat", sans-serif;
+      font-size: 1.2rem;
+      font-weight: 400;
+    }
+  }
+
+  h1 {
+    padding: 17rem 2rem 0;
+    max-width: 25rem;
+    font-family: "Barlow Condensed", sans-serif;
+    color: white;
+    font-size: 11rem;
+
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+
+      text {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 64px;
+        font-weight: 700;
+
+        fill: transparent;
+        stroke: white;
+        stroke-width: 1.5;
+
+        stroke-dasharray: 500;
+        stroke-dashoffset: 500;
+
+        paint-order: stroke fill;
+
+        animation: anime-text 3s ease-in-out forwards;
+      }
+    }
+  }
+
+  button {
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 45px;
+    margin: 9rem 0;
+    padding: 2rem 2rem;
+    font-size: 2rem;
+    font-family: var(--font-barlow-condensed);
+    color: white;
+  }
+
+  /*Mediaqueries for tablet(Tablet 900px) and mobilephone(600px)*/
+
+  @media (max-width: 900px) {
+    .Navbar-FrontPage {
+      width: auto;
+      gap: 0.7rem;
+      padding-right: 1.5rem;
+      background-color: black;
+      .Logo {
+        height: 4rem;
+        margin-right: 1rem;
+        padding-left: 1rem;
+      }
+    }
+
+    h1 {
+      padding: 14rem 1rem 0;
+    }
+
+    button {
+      margin: 5rem 0;
+      font-size: 1.8rem;
+    }
+  }
+
+  @media (max-width: 640px) {
+    padding: 1rem;
+    .Navbar-FrontPage {
+      left: 1rem;
+      right: 1rem;
+      justify-content: center;
+      gap: 0.7rem;
+      padding: 0.5rem;
+
+      .Logo {
+        height: 2.5rem;
+        margin-right: 0;
+        padding-left: 0;
+      }
+    }
+  }
+}
+
+@keyframes anime-text {
+  0% {
+    stroke-dashoffset: 500;
+    fill: transparent;
+  }
+
+  50% {
+    fill: transparent;
+  }
+
+  100% {
+    stroke-dashoffset: 0;
+    fill: white;
+  }
+}
+
+/*************
+Section Art of Pushing Limits
+****************/
+
+.Art-Pushing-limits {
+  background-color: white;
+  min-height: 50vh;
+
+  .Section-Separation {
+    display: flex;
+    gap: 2rem;
+
+    .Art-Pushing-limits-Picture {
+      height: 35rem;
+      object-fit: cover;
+    }
+
+    .Pushing-Limits-Text {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      padding-top: 3rem;
+
+      h2 {
+        font-family: var(--font-barlow-condensed);
+      }
+
+      p {
+        font-family: var(--font-montserrat);
+      }
+    }
+  }
+
+  /*Mediaqueries for tablet(Tablet 900px) and mobilephone(600px)*/
+
+  @media (max-width: 900px) {
+    padding: 2rem;
+
+    .Section-Separation {
+      flex-direction: column;
+      .Art-Pushing-limits-Picture {
+        width: 100%;
+        height: 24rem;
+      }
+
+      .Pushing-Limits-Text {
+        padding-top: 0;
+      }
+    }
+  }
+
+  @media (max-width: 640px) {
+    padding: 1rem;
+
+    .Section-Separation {
+      .Art-Pushing-limits-Picture {
+        height: 16rem;
+      }
+
+      .Pushing-Limits-Text {
+        gap: 1rem;
+      }
+    }
+  }
+}
+
+/********
+SubSection Tips Extreme-Athlete
+**************/
+.Tips-be-Extreme-Athlete {
+  background-color: gray;
+  min-height: 60vh;
+  padding: 3rem 3rem;
+
+  .div-section {
+    display: flex;
+    align-items: center;
+    gap: 10rem;
+    .Introduction-tips {
+      .Tips-header {
+        max-width: 33;
+        color: black;
+        font-family: "Barlow Condensed", fantasy;
+        font-size: 2rem;
+      }
+
+      .Tips-text {
+        padding-top: 2rem;
+        letter-spacing: 0.1rem;
+        max-width: 70ch;
+        font-family: var(--font-montserrat);
+      }
+
+      .Tips-href {
+        display: inline-block;
+        text-decoration: none;
+        color: black;
+        border-bottom: 1px solid black;
+        margin: 2rem;
+        font-size: 1.5rem;
+        font-family: var(--font-montserrat);
+      }
+    }
+
+    .Sticker-Tips {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      .Tip-1 {
+        display: flex;
+        font-family: var(--font-montserrat);
+        .Tip-Icon {
+          width: 4rem;
+          height: 4rem;
+          object-fit: cover;
+        }
+
+        .Tip-separation-line {
+          width: 4rem;
+          height: 4rem;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+
+  .team-values {
+    display: flex;
+    padding-top: 5rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+
+    .precision,
+    .creativity,
+    .pasion {
+      text-align: center;
+      span {
+        font-family: var(--font-barlow-condensed);
+        font-size: 1.5rem;
+        color: var(--Pink);
+      }
+      h3 {
+        color: var(--white);
+        font-family: var(--font-barlow-condensed);
+        font-size: 2rem;
+      }
+
+      p {
+        font-family: var(--font-playfair-display);
+        color: var(--white);
+      }
+    }
+
+    .horizontal-line {
+      width: 25rem;
+      height: 4rem;
+    }
+  }
+
+  /*Mediaqueries for tablet(Tablet 900px) and mobilephone(600px)*/
+  @media (max-width: 900px) {
+    padding: 2rem;
+
+    .div-section {
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .team-values {
+      .horizontal-line {
+        display: none;
+      }
+    }
+  }
+
+  @media (max-width: 640px) {
+    padding: 1rem;
+
+    .div-section {
+      .Introduction-tips {
+        .Tips-header {
+          font-size: 1.8rem;
+        }
+        .Tips-text {
+          letter-spacing: 0;
+        }
+        .Tips-href {
+          margin: 1rem 0;
+          font-size: 1rem;
+        }
+      }
+      .Sticker-Tips {
+        gap: 1rem;
+      }
+    }
+
+    .team-values {
+      flex-direction: column;
+      padding-top: 2rem;
+    }
+  }
+}
+/***************************
+Minigallery section Section
+***************************/
+.Minigallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  gap: 0;
+  flex-wrap: wrap;
+
+  img {
+    display: block;
+    width: 100%;
+    height: clamp(10rem, 25vw, 20rem);
+    object-fit: cover;
+  }
+
+  /*Mediaqueries mobilephone(600px)*/
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+    img {
+      height: 12rem;
+    }
+  }
+}
+/***********
+  Comments Section
+  **************/
+
+/*Subsection comments-questions*/
+
+.Comments {
+  background-image: url("Imagenes/Comentarios_Fondo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding: 3rem 4rem;
+  position: relative;
+
+  h1 {
+    font-family: var(--font-barlow-condensed);
+  }
+
+  p {
+    padding: 2rem 6rem 2rem;
+    font-family: var(--font-playfair-display);
+    max-width: 80ch;
+  }
+
+  .carousel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    position: absolute;
+    padding: 0 4rem;
+    width: fit-content;
+    right: 40rem;
+    top: 20rem;
+
+    /* hidding the radios */
+    input[type="radio"] {
+      display: none;
+    }
+
+    /* Slider´s Window */
+    .viewport {
+      width: 790px;
+      overflow: hidden;
+    }
+
+    /*slider tape*/
+    .slider {
+      display: flex;
+      gap: 20px;
+      width: max-content;
+      transition: transform 0.5s ease;
+    }
+
+    /* Cards */
+    .card {
+      display: flex;
+      flex-direction: column;
+      width: 250px;
+      flex-shrink: 0;
+      border: 2px solid var(--black);
+      max-width: 50ch;
+      line-height: 1.2rem;
+      padding: 1.5rem;
+      flex-shrink: 0;
+
+      h3 {
+        font-family: var(--font-barlow-condensed);
+        padding-bottom: 1rem;
+
+        &::before {
+          content: "⭐⭐⭐⭐⭐";
+          display: block;
+          padding-bottom: 1rem;
+        }
+      }
+
+      p {
+        font-family: var(--font-playfair-display);
+        padding: 0;
+        margin: 0;
+      }
+    }
+
+    /* arrows */
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      display: none;
+    }
+
+    .prev {
+      left: 5px;
+    }
+
+    .next {
+      right: 5px;
+    }
+
+    .dots {
+      display: flex;
+      gap: 14px;
+
+      label {
+        width: 14px;
+        height: 14px;
+        background-color: transparent;
+        border: 1px solid black;
+        border-radius: 50%;
+        cursor: pointer;
+        transition:
+          background 0.3s,
+          transform 0.3s;
+      }
+    }
+  }
+
+  /*Mediaqueries for tablet(Tablet 900px) and mobilephone(600px)*/
+  @media(max-width: 900px){
+    padding: 2rem;
+
+    p{
+      padding: 1rem 0;
+    }
+
+    .carousel{
+      position: relative;
+      top: auto;
+      right: auto;
+      width: 100%;
+      padding: 0;
+      margin-top: 2rem;
+      gap: 2rem;
+
+      .viewport{
+        width: 32.5rem;
+        max-width: 100%;
+      }
+    }
+  }
+
+  @media (max-width: 640px){
+    
+  }
+}
+
+/* We control the movement of the slider. */
+
+#s1:checked ~ .viewport .slider {
+  transform: translateX(0);
+}
+
+#s2:checked ~ .viewport .slider {
+  transform: translateX(-270px);
+}
+
+#s3:checked ~ .viewport .slider {
+  transform: translateX(-540px);
+}
+
+/* Control over which arrows appear */
+
+#s1:checked ~ .n1 {
+  display: block;
+}
+
+#s2:checked ~ .p2,
+#s2:checked ~ .n2 {
+  display: block;
+}
+
+#s3:checked ~ .p3 {
+  display: block;
+}
+
+#s1:checked ~ .dots label[for="s1"],
+#s2:checked ~ .dots label[for="s2"],
+#s3:checked ~ .dots label[for="s3"] {
+  background-color: var(--Pink);
+  transform: scale(1, 1);
+}
+
+/***************************
+FOOTER Section
+***************************/
+
+.Footer {
+  background-color: var(--purple);
+  padding: 2.1rem 2rem;
+
+  .Footer-content {
+    display: flex;
+    justify-content: space-evenly;
+
+    .All-RIGHTS-RESERVE {
+      padding-top: 0.9rem;
+      h1 {
+        font-family: var(--font-barlow-condensed);
+        color: var(--white);
+      }
+
+      p {
+        font-family: var(--font-montserrat);
+        color: var(--white);
+      }
+    }
+
+    .Footer-Nav-Bar {
+      ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+        font-size: 0.9rem;
+      }
+      li {
+        list-style: none;
+      }
+      a {
+        text-decoration: none;
+        color: var(--white);
+        transition: 0.5s;
+        font-size: 1rem;
+        &:hover {
+          color: var(--Pink);
+        }
+      }
+    }
+
+    .General-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      .svg-text {
+        display: flex;
+        gap: 2rem;
+        p {
+          color: var(--white);
+        }
+      }
+
+      .email {
+        width: 2rem;
+        height: 2rem;
+        object-fit: cover;
+      }
+    }
+
+    .Social-Media {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1.2rem;
+      gap: 0.7rem;
+
+      p {
+        color: var(--white);
+        font-family: "Playfair Display";
+      }
+      .SocialM-icons {
+        display: flex;
+        gap: 1.2rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,346 @@
+/*Import the Typographys*/
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+/*root*/
+
+:root {
+    --font-barlow-condensed: 'Barlow Condensed', sans-serif;
+    --font-montserrat: 'Montserrat', sans-serif;
+    --font-playfair-display: 'Playfair Display', serif;
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/*************
+Section FrontPage
+****************/
+
+.FrontPage{
+    background-image: url("Imagenes/Portada-sports.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    padding: 3rem 3rem;
+
+      .Navbar-FrontPage{
+        display: flex;
+        gap: 2rem;
+        align-items: center;
+        max-width: 50rem;
+        width: 100%;
+        border: 1px solid white;
+        border-radius: 999px;
+        position: fixed;
+        margin-left: 30rem;
+       
+        
+        
+
+        .Logo{
+           width: auto;
+           height: 5rem;
+           object-fit: contain;
+           margin-right: 7rem;
+           padding-left: 2rem;
+        }
+
+        li{
+            list-style: none;
+        }
+
+        a{
+            text-decoration: none;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+    }
+
+    .FrontPage-Content{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding-top: 22rem;
+
+        h1{
+            font-size: 7rem;
+            font-family: 'Barlow Condensed', sans-serif;
+            letter-spacing: 1rem;
+            color: white;
+        }
+
+        p{
+            font-family: 'Barlow Condensed', serif;
+            color: white;
+            font-size: 3rem;
+            text-shadow: 10px 10px 10px rgba(255, 255, 255 , 233);
+        }
+    }
+}
+
+/*************
+Section Boxing
+****************/
+.Boxing{
+background-color: white;
+min-height: 80vh;
+padding: 3rem 3rem;
+
+
+.Introduction-Boxing{
+    display: flex;
+    flex-direction: column;
+    
+  
+    
+    .Title-Boxing{
+        display: flex;
+        align-items: center;
+        img{
+            width:4rem;
+            height: 3rem;
+            object-fit: contain;
+        }
+
+        h2{
+           font-family: var(--font-barlow-condensed);
+           font-size: 3rem;
+
+        }
+    }
+
+    .Initial-Boxing{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+
+        p{
+            font-family: var(--font-playfair-display);
+            max-width: 30rem;
+        }
+
+        img{
+            width: 18rem;
+            height: 18rem;
+            object-fit: cover;
+            border-radius: 25px;
+        }
+    }
+
+    a{
+        padding-bottom: 2rem;
+        text-decoration: none;
+        color: black;
+        position: relative;
+        left: 19rem;
+    }
+
+}
+
+.Boxing-information{
+  font-family: var(--font-playfair-display);
+  font-size: 1.2rem;
+}
+
+.Boxing-Cards{
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap:1rem;
+
+    .Card{
+        border: 1px solid black;
+         padding: 2rem 2rem 2rem 2rem;
+         display: flex;
+         flex-direction: column;
+         gap: .5rem;
+         .Number{
+          font-family: 'Barlow Condensed', serif;
+          font-size: 3rem;
+         }
+
+         .MiniTitles{
+             font-family: 'Barlow Condensed', serif;
+          font-size: 2rem;  
+         }
+
+         .Info-Content{
+           font-family: var(--font-playfair-display);
+         }
+    }
+
+
+}
+
+}
+
+/*************
+Section Cliff Diving
+****************/
+.Cliff-Diving{
+    background-color: gray;
+     padding: 4rem 4rem;
+     padding-bottom: 10rem;
+     min-height: 100vh;
+
+    .Title-CliffDiving{
+        display: flex;
+        align-items: center;
+     img{
+        width: 5rem;
+        height: 5rem;
+        object-fit: contain;
+     }
+
+     h2 {
+        font-family: 'Barlow Condensed', serif;
+        font-size: 2rem;
+        color: white;
+
+     }
+    }
+
+    .First-Cliff{
+        display: flex;
+        align-items: center;
+        gap:1.6rem;
+
+        p{
+            font-family: var(--font-playfair-display);
+            font-size: 1.5rem;
+            max-width: 51ch;
+        }
+
+        img{
+            width: 37rem;
+            height: 27rem;
+            object-fit: cover;
+            border-radius: 23px;
+            margin-left: 20rem;
+        }
+    }
+
+    .Separator-Line-Vertical{
+    object-fit: cover;
+    width: 16rem;
+    height: 50rem;
+    position: relative;
+    left: 50rem;
+    bottom: 24rem;
+    }
+
+    .Separator-Line-Horizontal{
+    object-fit: cover;
+    width: 90rem;
+    height: 20rem;
+    position: relative;
+    right: 10rem;
+      bottom: 35rem;
+    }
+
+     .Second-Cliff{
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        gap: 20rem;
+        margin-top: -35rem;
+
+        p{
+            font-family: var(--font-playfair-display);
+            font-size: 1.5rem;
+            max-width: 51ch;
+        }
+
+        img{
+            width: 37rem;
+            height: 27rem;
+            object-fit: cover;
+            border-radius: 23px;
+        }
+    }
+}
+
+/*****
+Subsection Wingsuiut Flying
+******/
+.Wingsuit-Flying{
+    padding: 3rem 3rem;
+        .Title-WF{
+        display: flex;
+        align-items: center;
+     img{
+        width: 5rem;
+        height: 5rem;
+        object-fit: contain;
+     }
+
+     h2 {
+        font-family: 'Barlow Condensed', serif;
+        font-size: 2rem;
+        color: black;
+
+     }
+    }
+
+    .Introduction-WF{
+        display: flex;
+        gap: 5rem;
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 17rem;
+        p{
+            font-family: var(--font-playfair-display);
+            max-width: 22ch;
+        }
+        img{
+            width: 20rem;
+            height: 29rem;
+            border-radius: 18px;
+            object-fit: cover;
+        }
+    }
+
+    .Numbers-Content{
+        display: flex;
+        gap: 12rem;
+        align-items: center;
+        justify-content: center;
+        border-bottom: 1px solid black;
+        margin-bottom: 2rem;
+
+        .Dates{
+            display: flex;
+            flex-direction: column;
+            gap: .1rem;
+            h4{
+                font-family: 'Barlow Condensed', serif;
+                font-size: 2rem;
+            }
+
+            p{
+                font-family: var(--font-playfair-display);
+                font-size: 1.2rem;
+            }
+        }
+    }
+
+    .MoreInformation-WF{
+        display: flex;
+        
+        justify-content: space-evenly;
+        p{
+          font-family: var(--font-playfair-display);
+          max-width: 50ch;
+        }
+
+        img{
+             width: 20rem;
+            height: 29rem;
+            border-radius: 18px;
+            object-fit: cover;
+        }
+    }
+}

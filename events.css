@@ -1,0 +1,397 @@
+/*Import the Typographys*/
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+/*root*/
+
+/* Root - Typography */
+:root {
+  --font-barlow-condensed: "Barlow Condensed", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-playfair-display: "Playfair Display", serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* FRONT PAGE */
+.Frontpage {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+
+  background-image: url("./Imagenes/Portada-Events.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 8%;
+  overflow: hidden;
+
+  .Navbar-FrontPage {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    max-width: 50rem;
+    width: 100%;
+    border: 1px solid white;
+    border-radius: 999px;
+    position: fixed;
+    top: 3rem;
+
+    .Logo {
+      width: auto;
+      height: 5rem;
+      object-fit: contain;
+      margin-right: 7rem;
+      padding-left: 2rem;
+    }
+
+    li {
+      list-style: none;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+      font-family: "Montserrat", sans-serif;
+    }
+  }
+
+  h1 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: clamp(40px, 5vw, 75px);
+    font-weight: 600;
+
+    color: white;
+
+    position: relative;
+    z-index: 2;
+  }
+}
+
+/* CONTENEDOR DEL TROFEO */
+.bottle-stage {
+  position: relative;
+
+  width: 45%;
+  height: 500px;
+
+  display: grid;
+  place-items: center;
+
+  opacity: 0;
+  animation: fade-in 1s ease-in forwards;
+}
+
+/* ANIMACIÓN DEL TROFEO */
+.bottle-float {
+  width: 100%;
+  height: 100%;
+
+  display: grid;
+  place-items: center;
+
+  animation: float 5s ease-in-out infinite;
+}
+
+/* IMAGEN DEL TROFEO */
+.bottle {
+  width: 100%;
+  height: 100%;
+
+  background-image: url("./Imagenes/Trofeo-Events.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  transform: rotate(-8deg);
+
+  filter: drop-shadow(8px 12px 12px rgba(0, 0, 0, 0.4));
+
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+/* HOVER */
+.bottle-stage:hover .bottle-float,
+.bottle-stage:focus-visible .bottle-float {
+  animation-play-state: paused;
+}
+
+.bottle-stage:hover .bottle,
+.bottle-stage:focus-visible .bottle {
+  transform: rotate(0deg) scale(1.05);
+}
+
+/* TOOLTIP */
+.bottle-tip {
+  display: none;
+}
+
+/* ANIMACIONES */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -10px;
+  }
+}
+
+/*Subsection Readyforaction*/
+.Ready-Action {
+  padding: 3rem 3rem;
+  .Ready {
+    font-family: var(--font-montserrat);
+    font-size: 4rem;
+  }
+  .Ready-Text-1 {
+    display: flex;
+    padding-top: 4rem;
+    gap: 2rem;
+    align-items: center;
+
+    p {
+      font-family: var(--font-playfair-display);
+      max-width: 72ch;
+      margin-left: 7rem;
+      letter-spacing: 0.1rem;
+    }
+
+    img {
+      width: 22rem;
+      height: 22rem;
+      border-radius: 12px;
+      object-fit: cover;
+      margin-left: 7rem;
+    }
+  }
+
+  .Ready-Text-2 {
+    display: flex;
+    padding-top: 4rem;
+    gap: 7rem;
+    padding-left: 23rem;
+    align-items: center;
+
+    p {
+      font-family: var(--font-playfair-display);
+      max-width: 65ch;
+      margin-left: 7rem;
+      letter-spacing: 0.1rem;
+    }
+
+    img {
+      width: 22rem;
+      height: 22rem;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+  }
+
+  .Ready-Text-3 {
+    display: flex;
+    padding-top: 4rem;
+    gap: 18rem;
+    padding-left: 18rem;
+    align-items: center;
+
+    .Text {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+
+      .Where-Action {
+        font-family: var(--font-montserrat);
+        font-size: 1rem;
+        font-weight: 800;
+      }
+
+      p {
+        font-family: var(--font-playfair-display);
+        max-width: 50ch;
+        letter-spacing: 0.1rem;
+      }
+
+      .Spotlight {
+        font-family: var(--font-playfair-display);
+        font-weight: 900;
+      }
+    }
+
+    img {
+      width: 22rem;
+      height: 22rem;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+  }
+}
+
+/*Subsection announced-events*/
+.announced-events {
+  padding: 3rem 3rem;
+
+  .Boxing-Events {
+    .Boxing-Event-Introduction {
+      h1 {
+        font-family: var(--font-playfair-display);
+        color: gray;
+        font-size: 5rem;
+      }
+
+      span {
+        color: gray;
+        font-family: var(--font-montserrat);
+      }
+    }
+
+    .Boxer {
+      width: auto;
+      height: 33rem;
+      object-fit: cover;
+      padding-left: 4rem;
+      padding-top: 1rem;
+    }
+  }
+
+    .CliffDiving-Events {
+    .CliffDiving-Event-Introduction {
+      h1 {
+        font-family: var(--font-playfair-display);
+        color: gray;
+        font-size: 5rem;
+      }
+
+      span {
+        color: gray;
+        font-family: var(--font-montserrat);
+      }
+    }
+
+    .Cliffer {
+      width: auto;
+      height: 39rem;
+      object-fit: cover;
+      padding-left: 19rem;
+      padding-top: 1rem;
+    }
+  }
+
+    .WingsuitFlying-Events {
+    .WingsuitFlying-Event-Introduction {
+      h1 {
+        font-family: var(--font-playfair-display);
+        color: gray;
+        font-size: 5rem;
+      }
+
+      span {
+        color: gray;
+        font-family: var(--font-montserrat);
+      }
+    }
+
+    .Wingsuiter {
+      width: auto;
+      height: 39rem;
+      object-fit: cover;
+      padding-left: 19rem;
+      padding-top: 1rem;
+    }
+  }
+
+  .Information-Cards {
+    display: flex;
+    gap: 1rem;
+    align-items: stretch;
+    padding-bottom: 4rem;
+
+    .sportsman {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex: 1;
+      min-width: 0;
+
+      .card {
+        width: 20rem;
+        height: 20rem;
+        background-color: GRAY;
+        border-radius: 14px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: 0.5s;
+        
+
+        &:hover {
+          height: 55rem;
+        }
+
+        img {
+          width: 20rem;
+          height: 20rem;
+          object-fit: cover;
+          display: block;
+        }
+
+        .content {
+          padding: 1rem;
+          text-align: left;
+          color: black;
+          background-color: gray;
+
+          h4{
+            font-family: var(--font-montserrat);
+            font-size: 1.6rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            letter-spacing: 0.2rem;
+          }
+
+          p{
+             font-family: var(--font-playfair-display);
+            font-size: 0.85rem;
+            font-weight: 400;
+            line-height: 1.7;
+            margin-bottom: 0.8rem;
+          }
+
+          span{
+            font-weight: 700;
+            color: black;
+          }
+        }
+      }
+    }
+
+    .Separator-Line {
+      position: relative;
+      top: 6rem;
+      width: 14rem;
+      height: 14rem;
+      object-fit: cover;
+    }
+  }
+}
