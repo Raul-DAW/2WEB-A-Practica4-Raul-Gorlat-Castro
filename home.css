@@ -241,7 +241,7 @@ SubSection Tips Extreme-Athlete
       .Tips-header {
         max-width: 33;
         color: black;
-        font-family: "Barlow Condensed", fantasy;
+        font-family: var(--font-barlow-condensed);
         font-size: 2rem;
       }
 
@@ -394,7 +394,6 @@ Minigallery section Section
 /*Subsection comments-questions*/
 
 .Comments {
-  background-image: url("Imagenes/Comentarios_Fondo.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -417,11 +416,12 @@ Minigallery section Section
     flex-direction: column;
     align-items: center;
     gap: 4rem;
-    position: absolute;
-    padding: 0 4rem;
     width: fit-content;
-    right: 40rem;
-    top: 20rem;
+    position: relative;
+      top: auto;
+      right: auto;
+      width: 100%;
+      padding: 0;
 
     /* hidding the radios */
     input[type="radio"] {
@@ -453,13 +453,14 @@ Minigallery section Section
       line-height: 1.2rem;
       padding: 1.5rem;
       flex-shrink: 0;
+      border: 1px solid black;
 
       h3 {
         font-family: var(--font-barlow-condensed);
         padding-bottom: 1rem;
 
         &::before {
-          content: "⭐⭐⭐⭐⭐";
+          content: "";
           display: block;
           padding-bottom: 1rem;
         }
@@ -476,9 +477,11 @@ Minigallery section Section
     .arrow {
       position: absolute;
       top: 50%;
+      margin: auto;
       transform: translateY(-50%);
       cursor: pointer;
       display: none;
+       font-size: 1.5rem;
     }
 
     .prev {
@@ -496,7 +499,7 @@ Minigallery section Section
       label {
         width: 14px;
         height: 14px;
-        background-color: transparent;
+        background-color: black;
         border: 1px solid black;
         border-radius: 50%;
         cursor: pointer;
@@ -516,23 +519,32 @@ Minigallery section Section
     }
 
     .carousel{
-      position: relative;
-      top: auto;
-      right: auto;
-      width: 100%;
-      padding: 0;
       margin-top: 2rem;
       gap: 2rem;
 
       .viewport{
         width: 32.5rem;
-        max-width: 100%;
+
       }
     }
   }
 
   @media (max-width: 640px){
-    
+    padding: 2rem 1rem;
+    h1{
+      font-size: clamp(2rem,7vw, 3rem);
+    }
+
+    .carousel{
+
+      .viewport{
+        width: 15.625rem;
+      }
+
+      .arrow{
+        font-size: 1.5rem;
+      }
+    }
   }
 }
 

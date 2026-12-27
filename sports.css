@@ -20,7 +20,7 @@ Section FrontPage
 
 .FrontPage{
     background-image: url("Imagenes/Portada-sports.png");
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     min-height: 100vh;
@@ -28,18 +28,14 @@ Section FrontPage
 
       .Navbar-FrontPage{
         display: flex;
-        gap: 2rem;
-        align-items: center;
-        max-width: 50rem;
-        width: 100%;
-        border: 1px solid white;
-        border-radius: 999px;
-        position: fixed;
-        margin-left: 30rem;
-       
-        
-        
-
+    gap: 2rem;
+    align-items: center;
+    max-width: 50rem;
+    width: 100%;
+    border: 1px solid white;
+    border-radius: 20px;
+    position: fixed;
+  
         .Logo{
            width: auto;
            height: 5rem;
@@ -79,6 +75,42 @@ Section FrontPage
             text-shadow: 10px 10px 10px rgba(255, 255, 255 , 233);
         }
     }
+
+     @media (max-width: 900px) {
+   .Navbar-FrontPage {
+      width: auto;
+      gap: 0.7rem;
+      padding-right: 1.5rem;
+      background-color: black;
+      .Logo {
+        height: 4rem;
+        margin-right: 1rem;
+        padding-left: 1rem;
+      }
+    }
+    .FrontPage-Content{
+        padding-top: 12rem;
+        gap: 1rem;
+     }
+  }
+
+    @media(max-width: 640px){
+      .Navbar-FrontPage {
+      left: 1rem;
+      right: 1rem;
+      justify-content: center;
+      gap: 0.7rem;
+      padding: 0.5rem;
+      max-width: 28rem;
+
+      .Logo {
+        height: 2.5rem;
+        margin-right: 0;
+        padding-left: 0;
+      }
+    }
+    
+    }
 }
 
 /*************
@@ -89,12 +121,9 @@ background-color: white;
 min-height: 80vh;
 padding: 3rem 3rem;
 
-
 .Introduction-Boxing{
     display: flex;
     flex-direction: column;
-    
-  
     
     .Title-Boxing{
         display: flex;
@@ -172,9 +201,33 @@ padding: 3rem 3rem;
          }
     }
 
-
 }
 
+ @media(max-width: 900px){
+    .Introduction-Boxing{
+        .Initial-Boxing{
+            flex-direction: column;
+            gap: 2rem;
+            p{
+                max-width: 100%;
+            }
+        }
+
+        a{
+            left: 0;
+            padding-top: 2rem;
+        }
+    }
+    .Boxing-Cards{
+        grid-template-columns: repeat(2, 1fr);
+    }
+ }
+
+ @media(max-width: 640px){
+   .Boxing-Cards{
+    grid-template-columns: repeat(1, minmax(0,1fr));
+   }
+ }
 }
 
 /*************
@@ -260,6 +313,16 @@ Section Cliff Diving
             object-fit: cover;
             border-radius: 23px;
         }
+    }
+
+    @media(max-width: 900px){
+     padding: 2rem;
+     padding-bottom: 3rem;
+
+     .First-Cliff{
+        flex-direction: column;
+        gap: 2rem;
+     }
     }
 }
 
