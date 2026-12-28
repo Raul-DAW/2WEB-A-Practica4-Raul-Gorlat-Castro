@@ -74,6 +74,27 @@
     position: relative;
     z-index: 2;
   }
+
+  @media(max-width: 900px){
+    padding: 2rem;
+
+    .Navbar-FrontPage{
+      left: 2rem;
+      right: 2rem;
+      width: auto;
+      top: 1rem;
+      gap: 1rem;
+      z-index: 10;
+
+      .Logo{
+        height: 3rem;
+        margin-right: 1rem;
+        padding-left: 1rem;
+      }
+    }
+
+
+  }
 }
 
 /* CONTENEDOR DEL TROFEO */
@@ -245,6 +266,28 @@
       object-fit: cover;
     }
   }
+
+  @media(max-width: 900px){
+    padding: 2rem;
+
+    .Ready-Text-1,
+    .Ready-Text-2,
+    .Ready-Text-3{
+      flex-direction: column;
+      gap: 2rem;
+      padding-left: 0;
+      padding-top: 2rem;
+
+      p{
+        margin-left: 0;
+      }
+
+      img{
+        margin-left: 0;
+        max-width: 100%;
+      }
+    }
+  }
 }
 
 /*Subsection announced-events*/
@@ -393,5 +436,35 @@
       height: 14rem;
       object-fit: cover;
     }
+  }
+
+  @media(max-width: 900px){
+    padding: 2rem;
+
+    .Boxing-Events .Boxer,
+    .CliffDiving-Events .Cliffer,
+    .WingsuitFlying-Events .Wingsuiter{
+      max-width: 100%;
+      height: auto;
+      padding-left: 0;
+    }
+
+    .Boxing-Events .Boxing-Event-Introduction h1,
+    .CliffDiving-Events .CliffDiving-Event-Introduction h1,
+    .WingsuitFlying-Events .WingsuitFlying-Event-Introduction h1{
+      font-size: 3rem;
+    }
+
+    .Information-Cards{
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+
+      .Separator-Line{
+        display: none;
+      }
+    }
+
+    
   }
 }

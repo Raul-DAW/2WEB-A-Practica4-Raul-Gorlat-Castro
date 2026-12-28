@@ -204,6 +204,10 @@
             }
         }
     }
+
+    @media(max-width: 900px){
+        
+    }
 }
 
  .Reserve{
@@ -347,93 +351,3 @@
 
     
    }
-
-@media (max-width: 768px) {
-
-    .Contact-Section {
-
-        .div-frontpage-contact {
-            flex-direction: column;
-            gap: 3rem;
-
-            padding: 9rem 1.5rem 4rem;
-
-            .contact-dates {
-                width: 100%;
-
-                .faq {
-
-                    .faq__intro h1 {
-                        font-size: 2.3rem;
-                    }
-
-                    .faq__list {
-
-                        .faq-item summary {
-                            font-size: 1.1rem;
-                        }
-                    }
-                }
-            }
-
-            .Contact-Picture {
-                width: 100%;
-                padding-top: 0;
-
-                img {
-                    width: 100%;
-                    max-width: 35rem;
-                    height: 35rem;
-                }
-            }
-        }
-
-        .Navbar-FrontPage {
-            gap: 1rem;
-            padding: 0.5rem 1rem;
-
-            .Logo {
-                height: 3rem;
-                margin-right: 0;
-                padding-left: 0;
-            }
-        }
-    }
-}
-
-@media (max-width: 480px) {
-
-    .Contact-Section {
-
-        .Navbar-FrontPage {
-            width: calc(100% - 1rem);
-            gap: 0.7rem;
-            justify-content: center;
-
-            a {
-                font-size: 0.7rem;
-            }
-
-            .Logo {
-                height: 2rem;
-            }
-        }
-
-        .div-frontpage-contact {
-
-            .contact-dates {
-
-                .faq {
-
-                    .faq__intro h1 {
-                        font-size: 2rem;
-                    }
-                }
-            }
-
-            .Contact-Picture img {
-                height: 28rem;
-            }
-        }
-    }
-}
