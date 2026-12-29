@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="128" viewBox="0 0 192 128" role="img" aria-label="Flag of Australia">
+  <title>Flag of Australia</title>
+  <defs>
+    <clipPath id="rounded"><rect x="1" y="1" width="190" height="126" rx="17"/></clipPath>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".19"/>
+      <stop offset=".52" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".09"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect x="0" y="0" width="192" height="128" fill="#00008B" /><g><rect x="0" y="0" width="96" height="64" fill="#012169" /><line x1="0" y1="0" x2="96" y2="64" stroke="#FFFFFF" stroke-width="16"/><line x1="96" y1="0" x2="0" y2="64" stroke="#FFFFFF" stroke-width="16"/><line x1="0" y1="0" x2="96" y2="64" stroke="#C8102E" stroke-width="7"/><line x1="96" y1="0" x2="0" y2="64" stroke="#C8102E" stroke-width="7"/><rect x="0" y="24" width="96" height="16" fill="#FFFFFF" /><rect x="40" y="0" width="16" height="64" fill="#FFFFFF" /><rect x="0" y="27.5" width="96" height="9" fill="#C8102E" /><rect x="43.5" y="0" width="9" height="64" fill="#C8102E" /></g><polygon points="47.000,80.000 49.595,87.612 57.164,84.895 52.830,91.669 59.674,95.893 51.675,96.728 52.640,104.713 47.000,98.980 41.360,104.713 42.325,96.728 34.326,95.893 41.170,91.669 36.836,84.895 44.405,87.612" fill="#FFFFFF"/><polygon points="145.000,12.000 147.195,18.441 153.600,16.142 149.933,21.874 155.724,25.448 148.956,26.155 149.773,32.911 145.000,28.060 140.227,32.911 141.044,26.155 134.276,25.448 140.067,21.874 136.400,16.142 142.805,18.441" fill="#FFFFFF"/><polygon points="169.000,50.000 171.195,56.441 177.600,54.142 173.933,59.874 179.724,63.448 172.956,64.155 173.773,70.911 169.000,66.060 164.227,70.911 165.044,64.155 158.276,63.448 164.067,59.874 160.400,54.142 166.805,56.441" fill="#FFFFFF"/><polygon points="145.000,90.000 147.195,96.441 153.600,94.142 149.933,99.874 155.724,103.448 148.956,104.155 149.773,110.911 145.000,106.060 140.227,110.911 141.044,104.155 134.276,103.448 140.067,99.874 136.400,94.142 142.805,96.441" fill="#FFFFFF"/><polygon points="112.000,49.000 114.195,55.441 120.600,53.142 116.933,58.874 122.724,62.448 115.956,63.155 116.773,69.911 112.000,65.060 107.227,69.911 108.044,63.155 101.276,62.448 107.067,58.874 103.400,53.142 109.805,55.441" fill="#FFFFFF"/><polygon points="135.000,58.000 136.552,61.864 140.706,62.146 137.511,64.816 138.527,68.854 135.000,66.640 131.473,68.854 132.489,64.816 129.294,62.146 133.448,61.864" fill="#FFFFFF"/>
+    <rect width="192" height="128" fill="url(#gloss)"/>
+  </g>
+  <rect x="1" y="1" width="190" height="126" rx="17" fill="none" stroke="#1E293B" stroke-opacity=".26" stroke-width="2"/>
+</svg>

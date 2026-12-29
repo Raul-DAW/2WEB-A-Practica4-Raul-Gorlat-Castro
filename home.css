@@ -184,10 +184,45 @@ Section Art of Pushing Limits
 
       h2 {
         font-family: var(--font-barlow-condensed);
+        text-transform: uppercase;
       }
 
       p {
         font-family: var(--font-montserrat);
+      }
+
+      a {
+        box-shadow: 0 0.3rem 0.8rem rgba(195, 77, 210, 0.3);
+        max-width: 55ch;
+      }
+
+      .Art-Buttons{
+        display: flex;
+        justify-content: space-evenly;
+        gap: 3rem;
+        margin-top: 4rem;
+        
+        .button-art-1{
+          border: 1px solid white;
+          border-radius: 20px;
+          padding: 1rem 1rem;
+          background-color: pink;
+         text-decoration: none;
+         color: white
+        }
+
+         .button-art-2{
+          border: 1px solid white;
+          border-radius: 20px;
+          padding: 1rem 1rem;
+          background-color: black;
+         text-decoration: none;
+         color: white
+        }
+
+        .button-art-2{
+
+        }
       }
     }
   }
@@ -418,10 +453,10 @@ Minigallery section Section
     gap: 4rem;
     width: fit-content;
     position: relative;
-      top: auto;
-      right: auto;
-      width: 100%;
-      padding: 0;
+    top: auto;
+    right: auto;
+    width: 100%;
+    padding: 0;
 
     /* hidding the radios */
     input[type="radio"] {
@@ -481,7 +516,7 @@ Minigallery section Section
       transform: translateY(-50%);
       cursor: pointer;
       display: none;
-       font-size: 1.5rem;
+      font-size: 1.5rem;
     }
 
     .prev {
@@ -511,37 +546,35 @@ Minigallery section Section
   }
 
   /*Mediaqueries for tablet(Tablet 900px) and mobilephone(600px)*/
-  @media(max-width: 900px){
+  @media (max-width: 900px) {
     padding: 2rem;
 
-    p{
+    p {
       padding: 1rem 0;
     }
 
-    .carousel{
+    .carousel {
       margin-top: 2rem;
       gap: 2rem;
 
-      .viewport{
+      .viewport {
         width: 32.5rem;
-
       }
     }
   }
 
-  @media (max-width: 640px){
+  @media (max-width: 640px) {
     padding: 2rem 1rem;
-    h1{
-      font-size: clamp(2rem,7vw, 3rem);
+    h1 {
+      font-size: clamp(2rem, 7vw, 3rem);
     }
 
-    .carousel{
-
-      .viewport{
+    .carousel {
+      .viewport {
         width: 15.625rem;
       }
 
-      .arrow{
+      .arrow {
         font-size: 1.5rem;
       }
     }

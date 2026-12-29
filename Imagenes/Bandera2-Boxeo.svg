@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="128" viewBox="0 0 192 128" role="img" aria-label="Flag of Panama">
+  <title>Flag of Panama</title>
+  <defs>
+    <clipPath id="rounded"><rect x="1" y="1" width="190" height="126" rx="17"/></clipPath>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".19"/>
+      <stop offset=".52" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".09"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect x="0" y="0" width="96" height="64" fill="#FFFFFF" /><rect x="96" y="0" width="96" height="64" fill="#D21034" /><rect x="0" y="64" width="96" height="64" fill="#005293" /><rect x="96" y="64" width="96" height="64" fill="#FFFFFF" /><polygon points="48.000,17.000 51.879,26.660 62.266,27.365 54.277,34.040 56.817,44.135 48.000,38.600 39.183,44.135 41.723,34.040 33.734,27.365 44.121,26.660" fill="#005293"/><polygon points="144.000,81.000 147.879,90.660 158.266,91.365 150.277,98.040 152.817,108.135 144.000,102.600 135.183,108.135 137.723,98.040 129.734,91.365 140.121,90.660" fill="#D21034"/>
+    <rect width="192" height="128" fill="url(#gloss)"/>
+  </g>
+  <rect x="1" y="1" width="190" height="126" rx="17" fill="none" stroke="#1E293B" stroke-opacity=".26" stroke-width="2"/>
+</svg>
