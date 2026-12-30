@@ -5,20 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact Section</title>
     <link rel="stylesheet" href="contact.css" />
+    <script src="burguer.js" defer></script>
   </head>
   <body>
     <section class="Questions-Section">
-      <ul class="Navbar-Questions">
-        <li>
-          <a href="index.html"
-            ><img class="Logo" src="Imagenes\logo-sports.png"
-          /></a>
-        </li>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="sports.html">Sports</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+      <!-- Navigation Bar -->
+      <header class="Navbar-Questions">
+        <a href="index.html">
+          <img
+            class="Logo"
+            src="Imagenes/logo-sports.png"
+            alt="X-Sports logo"
+          />
+        </a>
+
+        <!-- Burger Menu -->
+        <button
+          class="menu-toggle"
+          id="nav-icon"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <nav
+          class="primary-nav"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+        >
+          <ul class="primary-nav__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
 
       <div class="div-question">
         <div class="question-info">
@@ -100,76 +128,99 @@
     </section>
 
     <section class="Reserve">
-      <h1>Reserve your experience</h1>
+      <h1>LET´S CONNECT</h1>
 
       <div class="General-Reserve">
         <div class="Contact-Map">
           <div class="text-map">
-            <h2>Find us</h2>
+            <h2>GET IN TOUCH</h2>
 
-            <p>
-              Discover ABYSSÉ, an extraordinary dining experience heneath the
-              ocean
-            </p>
+            <p>Be part of the extreme sport community</p>
           </div>
 
-          <iframe
-            src="https://maps.google.com/maps?q=Puerto%20de%20Malaga&t=&z=15&ie=UTF8&iwloc=&output=embed"
-            loading="lazy"
-            title="ABYSSÉ Restaurant Location"
-          >
-          </iframe>
+          <div class="Contact-Reasons">
+            <div class="Reason">
+              <h3>01 / ASK US ANYTHING</h3>
+              <p>
+                Have questions about extreme sports or competitions? We're here
+                to help.
+              </p>
+            </div>
+
+            <div class="Reason">
+              <h3>02 / SHARE YOUR IDEAS</h3>
+              <p>
+                Suggest new content, athletes or events you'd like to see on
+                X-Sports.
+              </p>
+            </div>
+
+            <div class="Reason">
+              <h3>03 / COLLABORATE WITH US</h3>
+              <p>
+                Have a project or collaboration proposal? We'd love to hear from
+                you.
+              </p>
+            </div>
+          </div>
         </div>
 
         <div class="Book-table">
-          <h3>Book a table</h3>
-          <p>Your extraordinarydining experience begins here</p>
+          <h3>SEND US A MESSAGE</h3>
+          <p>
+            Have a question, a content suggestion or a collaboration idea? We'd
+            love to hear from you!
+          </p>
 
           <div class="Inputs-P">
             <p>Name</p>
             <input type="text" placeholder="Your full name" />
 
             <p>Email</p>
-            <input type="text" placeholder="Your email adress" />
+            <input type="text" placeholder="Your email address" />
           </div>
 
           <div class="Inputs-P">
-            <p>Date</p>
-            <input type="text" placeholder="Select a day" />
+            <p>Sport</p>
+            <input type="text" placeholder="e.g. Boxing" />
 
-            <p>Time</p>
-            <input type="text" placeholder="Select an hour" />
+            <p>Contact reason</p>
+            <input type="text" placeholder="e.g. Collaboration" />
           </div>
 
           <div class="Number-quest">
-            <p>Number of quests</p>
-            <input type="text" placeholder="Select Quest" />
+            <p>What is your message about?</p>
+            <input
+              type="text"
+              placeholder="Write us about your topic and your favourite sport to practise"
+            />
 
-            <p>Special Request</p>
+            <p>Your message</p>
             <input
               name=""
               id=""
-              placeholder="Let us know if you have any special request"
+              placeholder="Tell us anything about yourself or questions"
             />
           </div>
 
-          <button>Request a Reservation-></button>
+          <button>SEND MESSAGE-></button>
         </div>
       </div>
     </section>
 
+    <!--SubSection Footer-->
     <section class="Footer">
       <div class="Footer-content">
         <div class="All-RIGHTS-RESERVE">
-          <h1>ABYSSÉ</h1>
+          <img src="Imagenes\logo-sports.png" alt="" />
           <p>All rights reserve</p>
         </div>
 
         <div class="Footer-Nav-Bar">
           <ul>
             <li><a href="index.html">Home</a></li>
-            <li><a href="team.html">Team</a></li>
-            <li><a href="menu.html">Menu</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="events.html">Events</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
@@ -185,7 +236,7 @@
             <p>434 912 345 678</p>
           </div>
           <div class="svg-text">
-            <img class="email" src="Imagenes\email.png" alt="" />
+            <img class="email" src="Imagenes\email.svg" alt="" />
             <p>reservation@abvssér.com</p>
           </div>
         </div>
@@ -194,7 +245,7 @@
           <p>Follow us in our social media</p>
           <div class="SocialM-icons">
             <img src="Imagenes\youtube.svg" alt="" class="" />
-            <img src="Imagenes\facebook.svg" alt="" class="" />
+            <img src="Imagenes\twitter.svg" alt="" class="" />
             <img src="Imagenes\instagram.svg" alt="" class="" />
             <img src="Imagenes\tiktok.svg" alt="" class="" />
           </div>

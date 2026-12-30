@@ -5,21 +5,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sports Section</title>
     <link rel="stylesheet" href="sports.css" />
+    <script src="burguer.js" defer></script>
   </head>
   <body>
     <!--Subsection-Frontpage-->
     <section class="FrontPage">
-      <ul class="Navbar-FrontPage">
-        <li>
-          <a href="index.html"
-            ><img class="Logo" src="Imagenes\logo-sports.png"
-          /></a>
-        </li>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="sports.html">Sports</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+      <!-- Navigation Bar -->
+      <header class="Navbar-FrontPage">
+        <a href="index.html">
+          <img
+            class="Logo"
+            src="Imagenes/logo-sports.png"
+            alt="X-Sports logo"
+          />
+        </a>
+
+        <!-- Burger Menu -->
+        <button
+          class="menu-toggle"
+          id="nav-icon"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <nav
+          class="primary-nav"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+        >
+          <ul class="primary-nav__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
 
       <div class="FrontPage-Content">
         <h1>Sports</h1>
@@ -289,7 +317,49 @@
       </div>
     </section>
 
-    <!--Subsection HallFame-->
-    <section></section>
+    <!--SubSection Footer-->
+    <section class="Footer">
+      <div class="Footer-content">
+        <div class="All-RIGHTS-RESERVE">
+          <img src="Imagenes\logo-sports.png" alt="" />
+          <p>All rights reserve</p>
+        </div>
+
+        <div class="Footer-Nav-Bar">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="General-info">
+          <div class="svg-text">
+            <img src="Imagenes\Ubicaciom.svg" alt="" />
+            <p>Oceanic Towe Mariana Bav</p>
+          </div>
+
+          <div class="svg-text">
+            <img src="Imagenes\Telefono.svg" alt="" />
+            <p>434 912 345 678</p>
+          </div>
+          <div class="svg-text">
+            <img class="email" src="Imagenes\email.svg" alt="" />
+            <p>reservation@abvssér.com</p>
+          </div>
+        </div>
+
+        <div class="Social-Media">
+          <p>Follow us in our social media</p>
+          <div class="SocialM-icons">
+            <img src="Imagenes\youtube.svg" alt="" class="" />
+            <img src="Imagenes\twitter.svg" alt="" class="" />
+            <img src="Imagenes\instagram.svg" alt="" class="" />
+            <img src="Imagenes\tiktok.svg" alt="" class="" />
+          </div>
+        </div>
+      </div>
+    </section>
   </body>
 </html>

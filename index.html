@@ -10,17 +10,44 @@
   <body>
     <!--SubSection FrontPage-->
     <section class="FrontPage">
-      <ul class="Navbar-FrontPage">
-        <li>
-          <a href="index.html"
-            ><img class="Logo" src="Imagenes\logo-sports.png"
-          /></a>
-        </li>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="sports.html">Sports</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+      <!-- Navigation Bar -->
+      <header class="Navbar-FrontPage">
+        <a href="index.html">
+          <img
+            class="Logo"
+            src="Imagenes/logo-sports.png"
+            alt="X-Sports logo"
+          />
+        </a>
+
+        <!-- Burger Menu -->
+        <button
+          class="menu-toggle"
+          id="nav-icon"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <nav
+          class="primary-nav"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+        >
+          <ul class="primary-nav__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
 
       <h1 aria-label="Surpass your limits">
         <svg viewBox="0 0 350 145" aria-hidden="true">
@@ -419,7 +446,7 @@
     <section class="Footer">
       <div class="Footer-content">
         <div class="All-RIGHTS-RESERVE">
-          <img  src="Imagenes\logo-sports.png" alt="">
+          <img src="Imagenes\logo-sports.png" alt="" />
           <p>All rights reserve</p>
         </div>
 
