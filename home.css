@@ -7,6 +7,11 @@
   --font-barlow-condensed: "Barlow Condensed", sans-serif;
   --font-montserrat: "Montserrat", sans-serif;
   --font-playfair-display: "Playfair Display", serif;
+  --white: white;
+  --black: black;
+  --Pink: #F7A2C4;
+  --gray: gray;
+  --granate: #800020;
 }
 
 * {
@@ -33,7 +38,7 @@ Section FrontPage
     align-items: center;
     max-width: 50rem;
     width: 100%;
-    border: 1px solid white;
+    border: 1px solid var(--white);
     border-radius: 20px;
     position: fixed;
 
@@ -51,7 +56,7 @@ Section FrontPage
 
     a {
       text-decoration: none;
-      color: white;
+      color: var(--white);
       font-family: "Montserrat", sans-serif;
       font-size: 1.2rem;
       font-weight: 400;
@@ -62,7 +67,7 @@ Section FrontPage
     padding: 17rem 2rem 0;
     max-width: 25rem;
     font-family: "Barlow Condensed", sans-serif;
-    color: white;
+    color: var(--white);
     font-size: 11rem;
 
     svg {
@@ -76,7 +81,7 @@ Section FrontPage
         font-weight: 700;
 
         fill: transparent;
-        stroke: white;
+        stroke: var(--white);
         stroke-width: 1.5;
 
         stroke-dasharray: 500;
@@ -91,13 +96,13 @@ Section FrontPage
 
   button {
     background-color: transparent;
-    border: 1px solid white;
+    border: 1px solid var(--white);
     border-radius: 45px;
     margin: 9rem 0;
     padding: 2rem 2rem;
     font-size: 2rem;
     font-family: var(--font-barlow-condensed);
-    color: white;
+    color: var(--white);
   }
 
   /*Mediaqueries for tablet(Tablet 900px) and mobilephone(600px)*/
@@ -107,7 +112,7 @@ Section FrontPage
       width: auto;
       gap: 0.7rem;
       padding-right: 1.5rem;
-      background-color: black;
+      background-color: var(--black);
       .Logo {
         height: 4rem;
         margin-right: 1rem;
@@ -155,7 +160,7 @@ Section FrontPage
 
   100% {
     stroke-dashoffset: 0;
-    fill: white;
+    fill: var(--white);
   }
 }
 
@@ -164,7 +169,7 @@ Section Art of Pushing Limits
 ****************/
 
 .Art-Pushing-limits {
-  background-color: white;
+  background-color: var(--white);
   min-height: 50vh;
 
   .Section-Separation {
@@ -219,10 +224,6 @@ Section Art of Pushing Limits
          text-decoration: none;
          color: white
         }
-
-        .button-art-2{
-
-        }
       }
     }
   }
@@ -264,7 +265,7 @@ Section Art of Pushing Limits
 SubSection Tips Extreme-Athlete
 **************/
 .Tips-be-Extreme-Athlete {
-  background-color: gray;
+  background-color: var(--black);
   min-height: 60vh;
   padding: 3rem 3rem;
 
@@ -274,37 +275,43 @@ SubSection Tips Extreme-Athlete
     gap: 10rem;
     .Introduction-tips {
       .Tips-header {
-        max-width: 33;
-        color: black;
+        color: var(--white);
         font-family: var(--font-barlow-condensed);
         font-size: 2rem;
+        border-left: 4px solid var(--Pink);
+        padding-left: 1rem;
       }
 
       .Tips-text {
         padding-top: 2rem;
         letter-spacing: 0.1rem;
         max-width: 70ch;
+        color: var(--white);
         font-family: var(--font-montserrat);
       }
 
       .Tips-href {
         display: inline-block;
         text-decoration: none;
-        color: black;
-        border-bottom: 1px solid black;
-        margin: 2rem;
+        color: var(--white);
+        padding: 1rem 1rem 1rem 1rem;
+        border: 1px solid var(--Pink);
+        margin-top: 4rem;
         font-size: 1.5rem;
-        font-family: var(--font-montserrat);
+        font-family: var(--font-barlow-condensed);
       }
     }
 
     .Sticker-Tips {
       display: flex;
       flex-direction: column;
+      align-items: center;
       gap: 2rem;
       .Tip-1 {
         display: flex;
         font-family: var(--font-montserrat);
+        color: var(--white);
+        align-items: center;
         .Tip-Icon {
           width: 4rem;
           height: 4rem;
@@ -312,8 +319,8 @@ SubSection Tips Extreme-Athlete
         }
 
         .Tip-separation-line {
-          width: 4rem;
-          height: 4rem;
+          width: 6rem;
+          height: 6rem;
           object-fit: contain;
         }
       }
@@ -422,6 +429,185 @@ Minigallery section Section
     }
   }
 }
+
+/***************************
+New section Section
+***************************/
+.New{
+  padding: 3rem 3rem;
+  .series{
+    margin-top: clamp( 3rem, 2rem + 3.333vw, 6rem);
+
+    .series__heading{
+        display: grid;
+        grid-template-columns: minmax(0,1fr) minmax(15rem, 30rem);
+        align-items: end;
+        column-gap: clamp(1.5rem, 0rem + 5vw, 6rem);
+        margin-bottom: 2rem;
+
+        .eyebrow{
+            grid-column: 1 / -1;
+            font-family: var(--font-playfair-display);
+        }
+
+        h3{
+            text-transform: uppercase;
+            font-size: clamp(1.6rem, 1.267rem + 1.111vw, 2.6rem);
+            font-family: var(--font-playfair-display);
+        }
+
+        p:not( .eyebrow) {
+            font-size: .75rem;
+            color: var(--note);
+            line-height: 1.5;
+            max-width: 43ch;
+            justify-self: end;
+            grid-column: 2 / 3;
+        }
+
+        @media(max-width: 1040px){
+            grid-template-columns: minmax(0, 1fr);
+            align-items: start;
+            gap: 0.5rem;
+
+            .eyebrow{
+                grid-column: 1 / -1;
+            }
+
+            h3{
+                    grid-column: 1 / -1;
+            }
+
+            p:not(.eyebrow){
+                 grid-column: 1 / -1;
+                 margin-top: 1rem;
+                 max-width: 100%;
+            }
+        }
+    }
+
+    .series-list{
+        display: flex;
+        flex-direction: column;
+        border-top: 1px solid var(--black);
+
+        .series-item{
+            border-bottom: 1px solid var(--black);
+            
+
+            .series-item__link{
+                display: grid;
+                grid-template-columns: 3.5rem 6.5rem minmax(0, 1fr) 2.5rem;
+                align-items: center;
+                gap: clamp(1rem, 0.833rem + 0.556vw, 1.5rem);
+                padding: clamp(1rem, 0.833rem + 0.556vw, 1.5rem);
+                text-decoration: none;
+                transition: background .8s ease;
+
+                .series-item__index{
+                     font-size: .6rem;
+                     color: var(--black);
+                     text-transform: uppercase;
+                     font-weight: 500;
+                     letter-spacing: .12rem
+                }
+
+                .series-item__thumb{
+                   width: 6.5rem;
+                   display: block;
+                   height: auto;
+                   aspect-ratio: 1;
+                   overflow: hidden;
+                   border-radius: 1rem;
+                   background: var(--black);
+
+                   img{
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    transition: transform .3s ease;
+                   }
+                }
+
+                .series-item__body{
+                 display: block;
+                 color: var(--black);
+
+                 .series-item__title{
+                   text-transform: uppercase;
+                   font-size: clamp(1rem, 0.833rem + 0.566vw, 1.5rem);
+                   font-weight: 600;
+                   letter-spacing: -.03rem;
+                   display: block;
+                 }
+
+                 .series-item__meta{
+                    font-size: .6rem;
+                    text-transform: uppercase;
+                    letter-spacing: .12rem;
+                    display: block;
+                 }
+
+                  .series-item__desc{
+                     font-size: .75rem;
+                    color: var(--black);
+                    display: block;
+                 }
+
+        
+                }
+
+                .series-item__arrow{
+                   display: flex;
+                   justify-content: center;
+                   align-items: center;
+                   height: 2.5rem;
+                   width: 2.5rem;
+                   border-radius: 50%;
+                   border: 1px solid var(--black);
+                   transition: background .4s ease;
+
+                   svg{
+                    width: 1rem;
+                    height: 1rem;
+                    color: var(--black);
+                    transition: color .4s, transform .4s ease-in-out;
+                   }
+
+                }
+
+                &:hover,
+                &:focus-visible{
+
+                    background: var(--gray);
+
+                    .series-item__thumb img{
+                        transform: scale(1.05);
+                    }
+
+                    .series-item__arrow{
+                        background: var(--granate);
+
+                        svg{
+                              color: var(--black);
+                              transform: rotate(45deg);
+                        }
+                        
+                    }
+                }
+
+                @media(max-width: 640px){
+                    grid-template-columns: 2rem 4rem minmax(0, 1fr) 2rem;
+                    .series-item__thumb{
+                        width: 4rem;
+
+                    }
+                }
+            }
+        }
+    }
+}
+}
 /***********
   Comments Section
   **************/
@@ -429,10 +615,7 @@ Minigallery section Section
 /*Subsection comments-questions*/
 
 .Comments {
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  min-height: 100vh;
+  min-height: 70vh;
   padding: 3rem 4rem;
   position: relative;
 
@@ -622,7 +805,7 @@ FOOTER Section
 ***************************/
 
 .Footer {
-  background-color: var(--purple);
+  background-color: var(--black);
   padding: 2.1rem 2rem;
 
   .Footer-content {
@@ -630,10 +813,13 @@ FOOTER Section
     justify-content: space-evenly;
 
     .All-RIGHTS-RESERVE {
+      display: flex;
+      flex-direction: column;
       padding-top: 0.9rem;
-      h1 {
-        font-family: var(--font-barlow-condensed);
-        color: var(--white);
+      img{
+        width: 7rem;
+        height: 3rem;
+        object-fit: contain;
       }
 
       p {
@@ -667,6 +853,7 @@ FOOTER Section
       display: flex;
       flex-direction: column;
       gap: 0.7rem;
+      align-items: center;
       .svg-text {
         display: flex;
         gap: 2rem;
@@ -696,6 +883,11 @@ FOOTER Section
       .SocialM-icons {
         display: flex;
         gap: 1.2rem;
+        img{
+          object-fit: contain;
+        width: 2rem;
+        height: 2rem;
+        }
       }
     }
   }
