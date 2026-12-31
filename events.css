@@ -1,8 +1,7 @@
 /*Import the Typographys*/
 @import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
-/*root*/
 
-/* Root - Typography */
+/*Root=>Typograhys and colours */
 :root {
   --font-barlow-condensed: "Barlow Condensed", sans-serif;
   --font-montserrat: "Montserrat", sans-serif;
@@ -20,7 +19,9 @@
   margin: 0;
 }
 
-/* FRONT PAGE */
+/***************************
+Subsection FrontPage
+***************************/
 .Frontpage {
   position: relative;
 
@@ -49,12 +50,14 @@
     max-width: 50rem;
     width: 100%;
 
-    border: 1px solid white;
-    border-radius: 999px;
+    border: 1px solid var(--white);
+    border-radius: 20px;
 
     position: fixed;
     top: 3rem;
+    left: 3rem;
     z-index: 1000;
+
     padding-right: 1rem;
 
     .Logo {
@@ -71,8 +74,10 @@
 
     a {
       text-decoration: none;
-      color: white;
-      font-family: "Montserrat", sans-serif;
+      color: var(--white);
+      font-family: var(--font-montserrat);
+      font-size: 1.2rem;
+      font-weight: 400;
       position: relative;
       z-index: 3;
     }
@@ -231,9 +236,7 @@
     }
   }
 }
-
-/* Menu Open */
-
+/*Menu Open*/
 body.menu-open {
   overflow: hidden;
 
@@ -272,8 +275,8 @@ body.menu-open {
   }
 }
 
-/* CONTENEDOR DEL TROFEO */
-.bottle-stage {
+/*trophy container*/
+.trophy-stage {
   position: relative;
 
   width: 45%;
@@ -286,8 +289,8 @@ body.menu-open {
   animation: fade-in 1s ease-in forwards;
 }
 
-/* ANIMACIÓN DEL TROFEO */
-.bottle-float {
+/*trophy´s animation*/
+.trophy-float {
   width: 100%;
   height: 100%;
 
@@ -297,8 +300,8 @@ body.menu-open {
   animation: float 5s ease-in-out infinite;
 }
 
-/* IMAGEN DEL TROFEO */
-.bottle {
+/*trophy picture*/
+.trophy {
   width: 100%;
   height: 100%;
 
@@ -315,23 +318,18 @@ body.menu-open {
   transition: transform 0.2s ease;
 }
 
-/* HOVER */
-.bottle-stage:hover .bottle-float,
-.bottle-stage:focus-visible .bottle-float {
+/*Trophy hover */
+.trophy-stage:hover .trophy-float,
+.trophy-stage:focus-visible .trophy-float {
   animation-play-state: paused;
 }
 
-.bottle-stage:hover .bottle,
-.bottle-stage:focus-visible .bottle {
+.trophy-stage:hover .trophy,
+.trophy-stage:focus-visible .trophy {
   transform: rotate(0deg) scale(1.05);
 }
 
-/* TOOLTIP */
-.bottle-tip {
-  display: none;
-}
-
-/* ANIMACIONES */
+/*animations*/
 @keyframes fade-in {
   from {
     opacity: 0;
@@ -353,7 +351,9 @@ body.menu-open {
   }
 }
 
-/*Subsection Readyforaction*/
+/***************************
+Subsection Ready for Action
+***************************/
 .Ready-Action {
   padding: 3rem 3rem;
   .Ready {
@@ -465,7 +465,9 @@ body.menu-open {
   }
 }
 
-/*Subsection announced-events*/
+/***************************
+Subsection announced-events
+***************************/
 .announced-events {
   padding: 3rem 3rem;
 
@@ -655,8 +657,10 @@ body.menu-open {
   }
 }
 
-/*Subsection HallFame*/
-/*--------------------------------------------------------------------------Galeria section/Portfolio-----------------------------.*/
+/***************************
+Subsection Hall Fame
+***************************/
+
 .Hall-Fame {
   background-color: gray;
   padding: 3rem 3rem;
@@ -723,7 +727,7 @@ body.menu-open {
         }
 
         .Picture-Number {
-          /*indice de la foto*/
+          /*Photo index*/
           position: absolute;
           top: 1rem;
           left: 1rem;
@@ -793,26 +797,21 @@ body.menu-open {
           }
         }
       }
-
-      @media (max-width: 1040px) {
+      @media (max-width: 900px) {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-rows:
-          clamp(280px, 44vw, 420px) clamp(200px, 30vw, 300px)
-          clamp(250px, 35vw, 340px);
-        grid-template-areas:
-          "landscape landscape"
-          "portrait texture"
-          "portrait street";
+
+        .Picture {
+          height: 30rem;
+        }
       }
 
-      @media (max-width: 640px) {
-        grid-template-columns: 1fr;
-        grid-template-areas:
-          "landscape"
-          "street"
-          "texture"
-          "portrait";
-      }
+   @media (max-width: 640px) {
+  grid-template-columns: 1fr;
+
+  .Picture {
+    height: 28rem;
+  }
+}
     }
 
     .works__foot {
@@ -838,9 +837,9 @@ body.menu-open {
   }
 }
 
-/***************************
-FOOTER Section
-***************************/
+/*************
+Subsection Footer
+****************/
 
 .Footer {
   background-color: var(--black);
@@ -897,6 +896,10 @@ FOOTER Section
         gap: 2rem;
         p {
           color: var(--white);
+          transition: 0.3s;
+          &:hover {
+            color: var(--Pink);
+          }
         }
       }
 
@@ -904,6 +907,10 @@ FOOTER Section
         width: 2rem;
         height: 2rem;
         object-fit: cover;
+        transition: 0.3s;
+        &:hover {
+          transform: scale(1.2);
+        }
       }
     }
 
@@ -925,7 +932,64 @@ FOOTER Section
           object-fit: contain;
           width: 2rem;
           height: 2rem;
+          transition: 0.3s;
+          &:hover {
+            transform: scale(1.2);
+          }
         }
+      }
+    }
+  }
+
+  @media (max-width: 900px) {
+    .Footer-content {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+      justify-items: center;
+      text-align: center;
+
+      .All-RIGHTS-RESERVE {
+        align-items: center;
+      }
+
+      .Footer-Nav-Bar {
+        ul {
+          align-items: center;
+        }
+      }
+    }
+  }
+  @media (max-width: 640px) {
+    padding: 2rem 1rem;
+
+    .Footer-content {
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+
+      .All-RIGHTS-RESERVE {
+        align-items: center;
+        text-align: center;
+      }
+
+      .Footer-Nav-Bar {
+        ul {
+          align-items: center;
+        }
+      }
+
+      .General-info {
+        text-align: center;
+
+        .svg-text {
+          justify-content: center;
+          align-items: center;
+        }
+      }
+
+      .Social-Media {
+        padding: 0;
       }
     }
   }

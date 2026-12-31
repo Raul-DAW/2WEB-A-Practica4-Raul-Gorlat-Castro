@@ -21,7 +21,7 @@
 }
 
 /*************
-Section FrontPage
+Subsection FrontPage
 ****************/
 
 .FrontPage {
@@ -52,7 +52,6 @@ Section FrontPage
 
     padding-right: 1rem;
 
-
     .Logo {
       width: auto;
       height: 5rem;
@@ -73,6 +72,10 @@ Section FrontPage
       font-weight: 400;
       position: relative;
       z-index: 3;
+      transition: 0.5s;
+      &:hover {
+        color: var(--granate);
+      }
     }
 
     .primary-nav__list {
@@ -158,15 +161,22 @@ Section FrontPage
     }
   }
 
-  button {
+  .Buuton-a {
     background-color: transparent;
     border: 1px solid var(--white);
     border-radius: 45px;
-    margin: 9rem 0;
+    display: inline-block;
+    margin-top: 9rem;
     padding: 2rem 2rem;
     font-size: 2rem;
     font-family: var(--font-barlow-condensed);
     color: var(--white);
+    transition: 0.5s;
+
+    &:hover {
+      color: var(--granate);
+      transform: scale(1.03);
+    }
   }
 
   /*Mediaqueries for tablet(Tablet 900px) and mobilephone(600px)*/
@@ -190,12 +200,12 @@ Section FrontPage
         padding-left: 1rem;
       }
 
-      /* Mostrar hamburguesa */
+      /*Show burguer */
       .menu-toggle {
         display: block;
       }
 
-      /* Menú desplegable */
+      /*drop-down menu*/
       .primary-nav {
         position: fixed;
         inset: 0;
@@ -237,15 +247,6 @@ Section FrontPage
       padding: 14rem 1rem 0;
     }
 
-    > button {
-      margin: 5rem 0;
-      font-size: 1.8rem;
-    }
-
-    h1 {
-      padding: 14rem 1rem 0;
-    }
-
     button {
       margin: 5rem 0;
       font-size: 1.8rem;
@@ -276,7 +277,6 @@ body.menu-open {
   overflow: hidden;
 
   .Navbar-FrontPage {
-
     .primary-nav {
       opacity: 1;
       visibility: visible;
@@ -290,7 +290,6 @@ body.menu-open {
     }
 
     .menu-toggle span {
-
       &:nth-child(1) {
         top: 1.4rem;
         width: 1.6rem;
@@ -377,6 +376,12 @@ Section Art of Pushing Limits
           background-color: pink;
           text-decoration: none;
           color: white;
+          transition: 0.5s;
+
+          &:hover {
+            color: var(--granate);
+            transform: scale(1.05);
+          }
         }
 
         .button-art-2 {
@@ -386,6 +391,12 @@ Section Art of Pushing Limits
           background-color: black;
           text-decoration: none;
           color: white;
+          transition: 0.5s;
+
+          &:hover {
+            color: var(--granate);
+            transform: scale(1.03);
+          }
         }
       }
     }
@@ -454,6 +465,7 @@ SubSection Tips Extreme-Athlete
       }
 
       .Tips-href {
+        border-radius: 20px;
         display: inline-block;
         text-decoration: none;
         color: var(--white);
@@ -462,6 +474,12 @@ SubSection Tips Extreme-Athlete
         margin-top: 4rem;
         font-size: 1.5rem;
         font-family: var(--font-barlow-condensed);
+        transition: 0.5s;
+
+        &:hover {
+          color: var(--Pink);
+          transform: scale(1.03);
+        }
       }
     }
 
@@ -490,16 +508,16 @@ SubSection Tips Extreme-Athlete
     }
   }
 
-  .team-values {
+  .deportist-values {
     display: flex;
     padding-top: 5rem;
     align-items: center;
     justify-content: space-between;
     gap: 2rem;
 
-    .precision,
-    .creativity,
-    .pasion {
+    .determination,
+    .consistency,
+    .confidence {
       text-align: center;
       span {
         font-family: var(--font-barlow-condensed);
@@ -532,7 +550,7 @@ SubSection Tips Extreme-Athlete
       flex-direction: column;
       gap: 2rem;
     }
-    .team-values {
+    .deportist-values {
       .horizontal-line {
         display: none;
       }
@@ -560,14 +578,14 @@ SubSection Tips Extreme-Athlete
       }
     }
 
-    .team-values {
+    .deportist-values {
       flex-direction: column;
       padding-top: 2rem;
     }
   }
 }
 /***************************
-Minigallery section Section
+Subsection Minigallery
 ***************************/
 .Minigallery {
   display: grid;
@@ -581,6 +599,10 @@ Minigallery section Section
     width: 100%;
     height: clamp(10rem, 25vw, 20rem);
     object-fit: cover;
+    transition: 0.5s;
+    &:hover {
+      transform: scale(1.04);
+    }
   }
 
   /*Mediaqueries mobilephone(600px)*/
@@ -593,15 +615,15 @@ Minigallery section Section
   }
 }
 
-/***************************
-New section Section
-***************************/
-.New {
+/*************
+Subsection Edge of competition
+****************/
+.Edge-competition {
   padding: 3rem 3rem;
-  .series {
+  .Competition-Content {
     margin-top: clamp(3rem, 2rem + 3.333vw, 6rem);
 
-    .series__heading {
+    .Competition__heading {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(15rem, 30rem);
       align-items: end;
@@ -649,16 +671,16 @@ New section Section
       }
     }
 
-    .series-list {
+    .Competition-list {
       display: flex;
       flex-direction: column;
       border-top: 1px solid var(--black);
       list-style: none;
 
-      .series-item {
+      .Competition-item {
         border-bottom: 1px solid var(--black);
 
-        .series-item__link {
+        .Competition-item__link {
           display: grid;
           grid-template-columns: 3.5rem 6.5rem minmax(0, 1fr) 2.5rem;
           align-items: center;
@@ -667,7 +689,7 @@ New section Section
           text-decoration: none;
           transition: background 0.8s ease;
 
-          .series-item__index {
+          .Competition-item__index {
             font-size: 0.6rem;
             color: var(--black);
             text-transform: uppercase;
@@ -675,7 +697,7 @@ New section Section
             letter-spacing: 0.12rem;
           }
 
-          .series-item__thumb {
+          .Competition-item__thumb {
             width: 6.5rem;
             display: block;
             height: auto;
@@ -692,12 +714,12 @@ New section Section
             }
           }
 
-          .series-item__body {
+          .Competition-item__body {
             display: block;
             color: var(--black);
             font-family: var(--font-montserrat);
 
-            .series-item__title {
+            .Competition-item__title {
               text-transform: uppercase;
               font-size: clamp(1rem, 0.833rem + 0.566vw, 1.5rem);
               font-weight: 600;
@@ -705,14 +727,14 @@ New section Section
               display: block;
             }
 
-            .series-item__meta {
+            .Competition-item__meta {
               font-size: 0.6rem;
               text-transform: uppercase;
               letter-spacing: 0.12rem;
               display: block;
             }
 
-            .series-item__desc {
+            .Competition-item__desc {
               font-size: 0.9rem;
               font-family: var(--font-playfair-display);
               color: var(--black);
@@ -722,7 +744,7 @@ New section Section
             }
           }
 
-          .series-item__arrow {
+          .Competition-item__arrow {
             display: flex;
             justify-content: center;
             align-items: center;
@@ -746,11 +768,11 @@ New section Section
           &:focus-visible {
             background: var(--gray);
 
-            .series-item__thumb img {
+            .Competition-item__thumb img {
               transform: scale(1.05);
             }
 
-            .series-item__arrow {
+            .Competition-item__arrow {
               background: var(--granate);
 
               svg {
@@ -762,7 +784,7 @@ New section Section
 
           @media (max-width: 640px) {
             grid-template-columns: 2rem 4rem minmax(0, 1fr) 2rem;
-            .series-item__thumb {
+            .Competition-item__thumb {
               width: 4rem;
             }
           }
@@ -771,13 +793,11 @@ New section Section
     }
   }
 }
-/***********
-  Comments Section
-  **************/
+/*************
+Subsection Tips for victory
+****************/
 
-/*Subsection comments-questions*/
-
-.Comments {
+.Tips-Victory {
   min-height: 70vh;
   padding: 3rem 4rem;
   position: relative;
@@ -927,7 +947,7 @@ New section Section
   }
 }
 
-/* We control the movement of the slider. */
+/*control the movement of the slider. */
 
 #s1:checked ~ .viewport .slider {
   transform: translateX(0);
@@ -963,9 +983,9 @@ New section Section
   transform: scale(1, 1);
 }
 
-/***************************
-FOOTER Section
-***************************/
+/*************
+Subsection Footer
+****************/
 
 .Footer {
   background-color: var(--black);
@@ -1022,6 +1042,10 @@ FOOTER Section
         gap: 2rem;
         p {
           color: var(--white);
+          transition: 0.3s;
+          &:hover {
+            color: var(--Pink);
+          }
         }
       }
 
@@ -1029,6 +1053,10 @@ FOOTER Section
         width: 2rem;
         height: 2rem;
         object-fit: cover;
+        transition: 0.3s;
+        &:hover {
+          transform: scale(1.2);
+        }
       }
     }
 
@@ -1050,7 +1078,63 @@ FOOTER Section
           object-fit: contain;
           width: 2rem;
           height: 2rem;
+          transition: 0.3s;
+          &:hover {
+            transform: scale(1.2);
+          }
         }
+      }
+    }
+  }
+  @media (max-width: 900px) {
+    .Footer-content {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+      justify-items: center;
+      text-align: center;
+
+      .All-RIGHTS-RESERVE {
+        align-items: center;
+      }
+
+      .Footer-Nav-Bar {
+        ul {
+          align-items: center;
+        }
+      }
+    }
+  }
+  @media (max-width: 640px) {
+    padding: 2rem 1rem;
+
+    .Footer-content {
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+
+      .All-RIGHTS-RESERVE {
+        align-items: center;
+        text-align: center;
+      }
+
+      .Footer-Nav-Bar {
+        ul {
+          align-items: center;
+        }
+      }
+
+      .General-info {
+        text-align: center;
+
+        .svg-text {
+          justify-content: center;
+          align-items: center;
+        }
+      }
+
+      .Social-Media {
+        padding: 0;
       }
     }
   }

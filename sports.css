@@ -20,7 +20,7 @@
 }
 
 /*************
-Section FrontPage
+Subsection FrontPage
 ****************/
 
 .FrontPage {
@@ -35,16 +35,20 @@ Section FrontPage
     display: flex;
     gap: 2rem;
     align-items: center;
+    justify-content: space-between;
+    background-color: var(--black);
+
     max-width: 50rem;
     width: 100%;
-    border: 1px solid white;
-    background-color: var(--black);
+
+    border: 1px solid var(--white);
     border-radius: 20px;
+
     position: fixed;
-    justify-content: space-between;
     top: 3rem;
     left: 3rem;
     z-index: 1000;
+
     padding-right: 1rem;
 
     .Logo {
@@ -61,8 +65,10 @@ Section FrontPage
 
     a {
       text-decoration: none;
-      color: white;
-      font-family: "Montserrat", sans-serif;
+      color: var(--white);
+      font-family: var(--font-montserrat);
+      font-size: 1.2rem;
+      font-weight: 400;
       position: relative;
       z-index: 3;
     }
@@ -238,9 +244,6 @@ Section FrontPage
 }
 
 /* Menu Open */
-
-/* Menu Open */
-
 body.menu-open {
   overflow: hidden;
 
@@ -280,7 +283,7 @@ body.menu-open {
 }
 
 /*************
-Section Boxing
+Subsection Boxing
 ****************/
 .Boxing {
   background-color: white;
@@ -321,14 +324,25 @@ Section Boxing
         height: 18rem;
         object-fit: cover;
         border-radius: 25px;
+        transition: 0.5s;
+        &:hover {
+          transform: scale(1.1);
+        }
       }
     }
 
     a {
-      padding-bottom: 2rem;
+      margin-bottom: 2rem;
+      padding: 1rem 1rem 1rem 2rem;
       text-decoration: none;
       color: black;
-      
+      border: 1px solid black;
+      max-width: 28ch;
+      transition: 0.3s;
+      &:hover {
+        color: var(--granate);
+        transform: scale(1.2);
+      }
     }
   }
 
@@ -365,6 +379,53 @@ Section Boxing
     }
   }
 
+  .Sport-Extra-Info {
+    margin-top: 2rem;
+
+    .Extra-Cards {
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+
+      .Extra-Card {
+        border: 1px solid black;
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        .Number {
+          font-family: var(--font-barlow-condensed);
+          font-size: 3rem;
+        }
+
+        h4 {
+          font-family: var(--font-barlow-condensed);
+          font-size: 2rem;
+          font-weight: 400;
+        }
+
+        p {
+          font-family: var(--font-playfair-display);
+          font-size: 1rem;
+        }
+      }
+    }
+
+    @media (max-width: 900px) {
+      .Extra-Cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .Extra-Cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+
   @media (max-width: 900px) {
     .Introduction-Boxing {
       .Initial-Boxing {
@@ -376,8 +437,9 @@ Section Boxing
       }
 
       a {
-        left: 0;
-        padding-top: 2rem;
+        align-self: center;
+        margin-top: 2rem;
+        padding: 1rem 2rem;
       }
     }
     .Boxing-Cards {
@@ -393,7 +455,7 @@ Section Boxing
 }
 
 /*************
-Section Cliff Diving
+Subsection CliffDiving
 ****************/
 .Cliff-Diving {
   background-color: gray;
@@ -441,6 +503,10 @@ Section Cliff Diving
       object-fit: cover;
       border-radius: 23px;
       margin-left: 0;
+      transition: 0.3s;
+      &:hover {
+        transform: scale(1.03);
+      }
     }
   }
 
@@ -458,9 +524,8 @@ Section Cliff Diving
     object-fit: cover;
     width: 92%;
     height: 2px;
-    position: absolute;
-    left: 4%;
-    top: 43%;
+    display: block;
+    margin: 0 auto;
   }
 
   .Second-Cliff {
@@ -485,34 +550,51 @@ Section Cliff Diving
       aspect-ratio: 37 / 27;
       object-fit: cover;
       border-radius: 23px;
+      transition: 0.3s;
+      &:hover {
+        transform: scale(1.03);
+      }
+    }
+  }
+  .Sport-Extra-Info {
+    margin-top: 2rem;
+
+    .Extra-Cards {
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+
+      .Extra-Card {
+        border: 1px solid black;
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        .Number {
+          font-family: var(--font-barlow-condensed);
+          font-size: 3rem;
+        }
+
+        h4 {
+          font-family: var(--font-barlow-condensed);
+          font-size: 2rem;
+          font-weight: 400;
+        }
+
+        p {
+          font-family: var(--font-playfair-display);
+          font-size: 1rem;
+          line-height: 1.5;
+        }
+      }
     }
   }
 
-  @media (max-width: 1100px) {
-    padding: 2rem;
+   
 
-    .First-Cliff,
-    .Second-Cliff {
-      gap: 2rem;
-
-      p {
-        font-size: 1rem;
-      }
-
-      img {
-        width: 43%;
-      }
-    }
-
-    .Separator-Line-Vertical {
-      top: 7rem;
-    }
-
-    .Separator-Line-Horizontal {
-      width: 94%;
-      left: 3%;
-    }
-  }
+  
 
   @media (max-width: 900px) {
     padding: 2rem;
@@ -521,6 +603,7 @@ Section Cliff Diving
     .First-Cliff {
       flex-direction: column;
       gap: 2rem;
+      padding-bottom: 0;
 
       p {
         max-width: 100%;
@@ -544,7 +627,7 @@ Section Cliff Diving
     .Second-Cliff {
       flex-direction: column;
       gap: 2rem;
-      margin-top: 3rem;
+      margin-top: 2rem;
 
       p {
         max-width: 100%;
@@ -560,9 +643,10 @@ Section Cliff Diving
     }
   }
 }
-/*****
-Subsection Wingsuiut Flying
-******/
+
+/*************
+Subsection WingsuitFlying
+****************/
 .Wingsuit-Flying {
   padding: 3rem 3rem;
   .Title-WF {
@@ -586,7 +670,7 @@ Subsection Wingsuiut Flying
     gap: 5rem;
     align-items: center;
     justify-content: center;
-    padding-bottom: 17rem;
+    padding-bottom: 3rem;
     p {
       font-family: var(--font-playfair-display);
       max-width: 22ch;
@@ -597,6 +681,10 @@ Subsection Wingsuiut Flying
       border-radius: 18px;
       object-fit: cover;
       max-width: 100%;
+      transition: 0.3s;
+      &:hover {
+        transform: scale(1.05);
+      }
     }
   }
 
@@ -638,6 +726,10 @@ Subsection Wingsuiut Flying
       height: 29rem;
       border-radius: 18px;
       object-fit: cover;
+      transition: 0.3s;
+      &:hover {
+        transform: scale(1.05);
+      }
     }
   }
 
@@ -663,7 +755,6 @@ Subsection Wingsuiut Flying
       flex-wrap: wrap;
       align-items: center;
       padding-bottom: 2rem;
-     
     }
 
     .MoreInformation-WF {
@@ -683,9 +774,12 @@ Subsection Wingsuiut Flying
   }
 }
 
-/***************************
-FOOTER Section
-***************************/
+/*************
+Subsection Footer
+****************/
+/*************
+Subsection Footer
+****************/
 
 .Footer {
   background-color: var(--black);
@@ -742,6 +836,10 @@ FOOTER Section
         gap: 2rem;
         p {
           color: var(--white);
+          transition: 0.3s;
+          &:hover {
+            color: var(--Pink);
+          }
         }
       }
 
@@ -749,6 +847,10 @@ FOOTER Section
         width: 2rem;
         height: 2rem;
         object-fit: cover;
+        transition: 0.3s;
+        &:hover {
+          transform: scale(1.2);
+        }
       }
     }
 
@@ -770,7 +872,64 @@ FOOTER Section
           object-fit: contain;
           width: 2rem;
           height: 2rem;
+          transition: 0.3s;
+          &:hover {
+            transform: scale(1.2);
+          }
         }
+      }
+    }
+  }
+
+  @media (max-width: 900px) {
+    .Footer-content {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+      justify-items: center;
+      text-align: center;
+
+      .All-RIGHTS-RESERVE {
+        align-items: center;
+      }
+
+      .Footer-Nav-Bar {
+        ul {
+          align-items: center;
+        }
+      }
+    }
+  }
+  @media (max-width: 640px) {
+    padding: 2rem 1rem;
+
+    .Footer-content {
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+
+      .All-RIGHTS-RESERVE {
+        align-items: center;
+        text-align: center;
+      }
+
+      .Footer-Nav-Bar {
+        ul {
+          align-items: center;
+        }
+      }
+
+      .General-info {
+        text-align: center;
+
+        .svg-text {
+          justify-content: center;
+          align-items: center;
+        }
+      }
+
+      .Social-Media {
+        padding: 0;
       }
     }
   }

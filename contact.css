@@ -25,29 +25,26 @@
     display: flex;
     gap: 2rem;
     align-items: center;
+    justify-content: space-between;
     background-color: var(--black);
 
     max-width: 50rem;
     width: 100%;
 
-    border: 1px solid white;
-    border-radius: 999px;
+    border: 1px solid var(--white);
+    border-radius: 20px;
 
     position: fixed;
-    top: 2rem;
-    left: 50%;
-    transform: translateX(-50%);
-
+    top: 3rem;
+    left: 3rem;
     z-index: 1000;
 
-    justify-content: space-between;
     padding-right: 1rem;
 
     .Logo {
       width: auto;
       height: 5rem;
       object-fit: contain;
-
       margin-right: 7rem;
       padding-left: 2rem;
     }
@@ -58,8 +55,10 @@
 
     a {
       text-decoration: none;
-      color: white;
+      color: var(--white);
       font-family: var(--font-montserrat);
+      font-size: 1.2rem;
+      font-weight: 400;
       position: relative;
       z-index: 3;
     }
@@ -255,6 +254,11 @@
         object-fit: cover;
 
         border: 5px solid pink;
+
+        transition: 0.3s;
+        &:hover {
+          transform: scale(1.05);
+        }
       }
     }
   }
@@ -410,8 +414,11 @@ body.menu-open {
   }
 }
 
-.Reserve {
-  background-color: var(--gray);
+/*************
+  Subsection Contact us
+****************/
+.Contact-Us {
+  background-color: #202124;
   min-height: 100vh;
   padding: 4rem 2rem;
 
@@ -422,13 +429,13 @@ body.menu-open {
     padding-bottom: 3rem;
   }
 
-  .General-Reserve {
+  .General-Contact {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
 
-    .Contact-Map {
-      .text-map {
+    .Contact-Info {
+      .Contact-Intro {
         display: flex;
         flex-direction: column;
         gap: 1rem;
@@ -456,7 +463,8 @@ body.menu-open {
         gap: 1rem;
 
         .Reason {
-          border: 1px solid var(--white);
+          background-color: #2d2e32;
+          border: 1px solid #64646a;
           border-radius: 12px;
           padding: 1.5rem;
 
@@ -475,28 +483,28 @@ body.menu-open {
       }
     }
 
-    .Book-table {
-      background-color: white;
+    .Contact-Form {
+      background-color: #f8f8f8;
       padding: 3rem 4rem;
       border-radius: 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 1.5rem;
+      gap: 1rem;
 
       h3 {
-        color: var(--DarkBlue);
+        color: var(--black);
         font-size: 2rem;
-        font-family: var(--font-italiana);
+        font-family: var(--font-montserrat);
       }
 
       p {
-        color: var(--DarkBlue);
-        font-family: var(--font-playfair);
+        color: var(--black);
+        font-family: var(--font-playfair-display);
         padding-right: 2rem;
       }
 
-      .Inputs-P {
+      .Contact-Fields {
         display: flex;
         align-items: center;
         justify-content: center;
@@ -504,8 +512,8 @@ body.menu-open {
         width: 100%;
 
         p {
-          font-family: var(--font-playfair);
-          color: var(--DarkBlue);
+          font-family: var(--font-playfair-display);
+          color: var(--black);
           font-weight: bold;
           width: 8rem;
         }
@@ -514,11 +522,11 @@ body.menu-open {
           width: 10rem;
           padding: 0.7rem;
           background-color: transparent;
-          border: 2px solid var(--DarkBlue);
+          border: 2px solid var(--black);
           border-radius: 5px;
           &::placeholder {
-            font-family: var(--font-playfair);
-            color: var(--DarkBlue);
+            font-family: var(--font-playfair-display);
+            color: var(--black);
           }
         }
       }
@@ -530,8 +538,8 @@ body.menu-open {
         width: 100%;
 
         p {
-          color: var(--DarkBlue);
-          font-family: var(--font-playfair);
+          color: var(--black);
+          font-family: var(--font-playfair-display);
           font-size: 1.2rem;
           font-weight: bold;
         }
@@ -539,12 +547,12 @@ body.menu-open {
         input {
           padding: 1rem;
           background-color: transparent;
-          border: 2px solid var(--DarkBlue);
+          border: 2px solid var(--black);
           border-radius: 5px;
 
           &::placeholder {
-            font-family: var(--font-playfair);
-            color: var(--DarkBlue);
+            font-family: var(--font-playfair-display);
+            color: var(--black);
           }
         }
       }
@@ -561,9 +569,14 @@ body.menu-open {
   }
 
   @media (max-width: 900px) {
-    .General-Reserve {
+    .General-Contact {
       flex-direction: column;
       gap: 3rem;
+
+      .Contact-Info {
+        width: 100%;
+        max-width: 35rem;
+      }
 
       .Contact-Map {
         width: 100%;
@@ -575,23 +588,32 @@ body.menu-open {
         }
       }
 
-      .Book-table {
+      .Contact-Form {
         width: 100%;
         max-width: 35rem;
         padding: 2rem;
 
-        .Inputs-P {
+        .Contact-Fields {
           gap: 1rem;
           flex-wrap: wrap;
         }
       }
     }
   }
+
+  @media (max-width: 640px) {
+    .General-Contact {
+      button {
+        padding: 1rem 2rem;
+        max-width: 100%;
+      }
+    }
+  }
 }
 
-/***************************
-FOOTER Section
-***************************/
+/*************
+Subsection Footer
+****************/
 
 .Footer {
   background-color: var(--black);
@@ -648,6 +670,10 @@ FOOTER Section
         gap: 2rem;
         p {
           color: var(--white);
+          transition: 0.3s;
+          &:hover {
+            color: var(--Pink);
+          }
         }
       }
 
@@ -655,6 +681,10 @@ FOOTER Section
         width: 2rem;
         height: 2rem;
         object-fit: cover;
+        transition: 0.3s;
+        &:hover {
+          transform: scale(1.2);
+        }
       }
     }
 
@@ -676,7 +706,63 @@ FOOTER Section
           object-fit: contain;
           width: 2rem;
           height: 2rem;
+          transition: 0.3s;
+          &:hover {
+            transform: scale(1.2);
+          }
         }
+      }
+    }
+  }
+  @media (max-width: 900px) {
+    .Footer-content {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+      justify-items: center;
+      text-align: center;
+
+      .All-RIGHTS-RESERVE {
+        align-items: center;
+      }
+
+      .Footer-Nav-Bar {
+        ul {
+          align-items: center;
+        }
+      }
+    }
+  }
+  @media (max-width: 640px) {
+    padding: 2rem 1rem;
+
+    .Footer-content {
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+
+      .All-RIGHTS-RESERVE {
+        align-items: center;
+        text-align: center;
+      }
+
+      .Footer-Nav-Bar {
+        ul {
+          align-items: center;
+        }
+      }
+
+      .General-info {
+        text-align: center;
+
+        .svg-text {
+          justify-content: center;
+          align-items: center;
+        }
+      }
+
+      .Social-Media {
+        padding: 0;
       }
     }
   }
