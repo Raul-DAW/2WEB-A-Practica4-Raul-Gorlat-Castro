@@ -653,10 +653,6 @@ Subsection announced-events
       flex-direction: column;
       align-items: center;
       gap: 2rem;
-
-      .Separator-Line {
-        display: none;
-      }
     }
   }
 }
@@ -730,25 +726,6 @@ Subsection Hall Fame
           transition: transform 0.5s ease;
         }
 
-        .Picture-Number {
-          /*Photo index*/
-          position: absolute;
-          top: 1rem;
-          left: 1rem;
-          background: rgba(255, 255, 255, 0.6);
-          border-radius: 50%;
-          width: 2.5rem;
-          height: 2.5rem;
-          font-size: 0.75rem;
-          font-weight: 500;
-          backdrop-filter: blur(6px);
-
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          z-index: 2;
-        }
-
         .Picture-Information {
           position: absolute;
           inset: 0;
@@ -816,27 +793,6 @@ Subsection Hall Fame
     height: 28rem;
   }
 }
-    }
-
-    .works__foot {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-top: 2rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--line);
-
-      p {
-        font-size: 0.75rem;
-        color: var(--note);
-        max-width: 76ch;
-      }
-
-      @media (max-width: 1040px) {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 2rem;
-      }
     }
   }
 }
@@ -968,6 +924,7 @@ Subsection Footer
     padding: 2rem 1rem;
 
     .Footer-content {
+      display: flex;
       flex-direction: column;
       align-items: center;
       gap: 2rem;

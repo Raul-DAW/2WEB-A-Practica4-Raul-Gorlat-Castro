@@ -252,6 +252,10 @@ body.menu-open {
   overflow: hidden;
 
   .FrontPage {
+    h1 {
+      font-size: 4rem;
+      letter-spacing: 0.3rem;
+    }
     .Navbar-FrontPage {
       .menu-toggle span {
         &:nth-child(1) {
@@ -416,18 +420,6 @@ Subsection Boxing
         }
       }
     }
-
-    @media (max-width: 900px) {
-      .Extra-Cards {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 640px) {
-      .Extra-Cards {
-        grid-template-columns: 1fr;
-      }
-    }
   }
 
   @media (max-width: 900px) {
@@ -446,14 +438,27 @@ Subsection Boxing
         padding: 1rem 2rem;
       }
     }
+
     .Boxing-Cards {
       grid-template-columns: repeat(2, 1fr);
+    }
+
+    .Sport-Extra-Info {
+      .Extra-Cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
   }
 
   @media (max-width: 640px) {
     .Boxing-Cards {
-      grid-template-columns: repeat(1, minmax(0, 1fr));
+      grid-template-columns: 1fr;
+    }
+
+    .Sport-Extra-Info {
+      .Extra-Cards {
+        grid-template-columns: 1fr;
+      }
     }
   }
 }
@@ -909,6 +914,7 @@ Subsection Footer
     padding: 2rem 1rem;
 
     .Footer-content {
+      display: flex;
       flex-direction: column;
       align-items: center;
       gap: 2rem;

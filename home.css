@@ -614,7 +614,7 @@ Subsection Edge of competition
 
       p:not(.eyebrow) {
         font-size: 1rem;
-        color: var(--note);
+        color: var(--black);
         line-height: 1.5;
         max-width: 43ch;
         justify-self: end;
@@ -1068,6 +1068,7 @@ Subsection Footer
     padding: 2rem 1rem;
 
     .Footer-content {
+      display: flex;
       flex-direction: column;
       align-items: center;
       gap: 2rem;
