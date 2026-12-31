@@ -71,6 +71,10 @@ Subsection FrontPage
       font-weight: 400;
       position: relative;
       z-index: 3;
+      transition: 0.5s;
+      &:hover {
+        color: var(--granate);
+      }
     }
 
     .primary-nav__list {
@@ -592,10 +596,6 @@ Subsection CliffDiving
     }
   }
 
-   
-
-  
-
   @media (max-width: 900px) {
     padding: 2rem;
     padding-bottom: 3rem;
@@ -639,6 +639,14 @@ Subsection CliffDiving
         width: 100%;
         max-width: 37rem;
         height: auto;
+      }
+    }
+  }
+
+  @media (max-width: 640px) {
+    .Sport-Extra-Info {
+      .Extra-Cards {
+        grid-template-columns: 1fr;
       }
     }
   }
@@ -774,9 +782,6 @@ Subsection WingsuitFlying
   }
 }
 
-/*************
-Subsection Footer
-****************/
 /*************
 Subsection Footer
 ****************/

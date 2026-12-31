@@ -33,22 +33,17 @@ Subsection FrontPage
   padding: 3rem 3rem;
 
   .Navbar-FrontPage {
+    background-color: var(--black);
     display: flex;
+    justify-content: space-between;
     gap: 2rem;
     align-items: center;
-    justify-content: space-between;
-    background-color: var(--black);
-
     max-width: 50rem;
-    width: 100%;
-
-    border: 1px solid var(--white);
-    border-radius: 20px;
-
     position: fixed;
     top: 3rem;
     left: 3rem;
-    z-index: 1000;
+    border: 1px solid var(--white);
+    border-radius: 20px;
 
     padding-right: 1rem;
 
@@ -165,6 +160,7 @@ Subsection FrontPage
     background-color: transparent;
     border: 1px solid var(--white);
     border-radius: 45px;
+    text-decoration: none;
     display: inline-block;
     margin-top: 9rem;
     padding: 2rem 2rem;
@@ -185,19 +181,11 @@ Subsection FrontPage
     .Navbar-FrontPage {
       width: auto;
       max-width: none;
-
-      left: 3rem;
       right: 3rem;
-
       gap: 0.7rem;
-      padding-right: 1.5rem;
-
-      background-color: var(--black);
 
       .Logo {
         height: 4rem;
-        margin-right: 1rem;
-        padding-left: 1rem;
       }
 
       /*Show burguer */
@@ -258,13 +246,10 @@ Subsection FrontPage
     .Navbar-FrontPage {
       left: 1rem;
       right: 1rem;
-      justify-content: center;
-      gap: 0.7rem;
       padding: 0.5rem;
 
       .Logo {
         height: 2.5rem;
-        margin-right: 0;
         padding-left: 0;
       }
     }
@@ -358,11 +343,6 @@ Section Art of Pushing Limits
         font-family: var(--font-montserrat);
       }
 
-      a {
-        box-shadow: 0 0.3rem 0.8rem rgba(195, 77, 210, 0.3);
-        max-width: 55ch;
-      }
-
       .Art-Buttons {
         display: flex;
         justify-content: space-evenly;
@@ -370,12 +350,12 @@ Section Art of Pushing Limits
         margin-top: 4rem;
 
         .button-art-1 {
-          border: 1px solid white;
+          border: 1px solid var(--white);
           border-radius: 20px;
           padding: 1rem 1rem;
-          background-color: pink;
+          background-color: var(--Pink);
           text-decoration: none;
-          color: white;
+          color: var(--white);
           transition: 0.5s;
 
           &:hover {
@@ -385,12 +365,12 @@ Section Art of Pushing Limits
         }
 
         .button-art-2 {
-          border: 1px solid white;
-          border-radius: 20px;
-          padding: 1rem 1rem;
           background-color: black;
           text-decoration: none;
           color: white;
+           border: 1px solid white;
+          border-radius: 20px;
+          padding: 1rem 1rem;
           transition: 0.5s;
 
           &:hover {
@@ -406,7 +386,6 @@ Section Art of Pushing Limits
 
   @media (max-width: 900px) {
     padding: 2rem;
-
     .Section-Separation {
       flex-direction: column;
       .Art-Pushing-limits-Picture {
@@ -419,7 +398,6 @@ Section Art of Pushing Limits
       }
     }
   }
-
   @media (max-width: 640px) {
     padding: 1rem;
 
@@ -453,7 +431,6 @@ SubSection Tips Extreme-Athlete
         font-family: var(--font-barlow-condensed);
         font-size: 2rem;
         border-left: 4px solid var(--Pink);
-        padding-left: 1rem;
       }
 
       .Tips-text {
@@ -465,9 +442,9 @@ SubSection Tips Extreme-Athlete
       }
 
       .Tips-href {
-        border-radius: 20px;
-        display: inline-block;
         text-decoration: none;
+         border-radius: 20px;
+        display: inline-block;
         color: var(--white);
         padding: 1rem 1rem 1rem 1rem;
         border: 1px solid var(--Pink);
@@ -545,7 +522,6 @@ SubSection Tips Extreme-Athlete
   /*Mediaqueries for tablet(Tablet 900px) and mobilephone(600px)*/
   @media (max-width: 900px) {
     padding: 2rem;
-
     .div-section {
       flex-direction: column;
       gap: 2rem;
@@ -590,12 +566,8 @@ Subsection Minigallery
 .Minigallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  width: 100%;
-  gap: 0;
-  flex-wrap: wrap;
 
   img {
-    display: block;
     width: 100%;
     height: clamp(10rem, 25vw, 20rem);
     object-fit: cover;
@@ -606,7 +578,6 @@ Subsection Minigallery
   }
 
   /*Mediaqueries mobilephone(600px)*/
-
   @media (max-width: 640px) {
     grid-template-columns: 1fr;
     img {
@@ -817,10 +788,7 @@ Subsection Tips for victory
     flex-direction: column;
     align-items: center;
     gap: 4rem;
-    width: fit-content;
     position: relative;
-    top: auto;
-    right: auto;
     width: 100%;
     padding: 0;
 
@@ -848,8 +816,6 @@ Subsection Tips for victory
       display: flex;
       flex-direction: column;
       width: 250px;
-      flex-shrink: 0;
-      border: 2px solid var(--black);
       max-width: 50ch;
       line-height: 1.2rem;
       padding: 1.5rem;
@@ -914,15 +880,12 @@ Subsection Tips for victory
   /*Mediaqueries for tablet(Tablet 900px) and mobilephone(600px)*/
   @media (max-width: 900px) {
     padding: 2rem;
-
     p {
       padding: 1rem 0;
     }
-
     .carousel {
       margin-top: 2rem;
       gap: 2rem;
-
       .viewport {
         width: 32.5rem;
       }
@@ -938,10 +901,6 @@ Subsection Tips for victory
     .carousel {
       .viewport {
         width: 15.625rem;
-      }
-
-      .arrow {
-        font-size: 1.5rem;
       }
     }
   }

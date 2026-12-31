@@ -61,6 +61,10 @@
       font-weight: 400;
       position: relative;
       z-index: 3;
+      transition: 0.5s;
+      &:hover {
+        color: var(--granate);
+      }
     }
 
     .primary-nav__list {
